@@ -1,0 +1,1 @@
+"""Minimal context builder pipeline."""

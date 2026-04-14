@@ -1,1 +1,4 @@
 .vscode
+.venv
+# ignore python cache files
+src/context_builder/__pycache__/
