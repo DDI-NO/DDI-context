@@ -1,10 +1,12 @@
 # agents.md
 
-This repository contains the markdown documentation for LLMs and agents for the Dementia Disease Initiation study and source code for its generation.
+This repository contains the markdown context documentation for LLMs and agents for the Dementia Disease Initiation study and source code for its generation.
 
 ## Goal for automated agents
 
-TODO
+- Help improve the sidecar generation codebase
+- Help maintain the context documentation
+- Suggest improvements to the context structure and content
 
 ## Project layout (high-level)
 
@@ -16,6 +18,8 @@ TODO
   - `index/`: Contains the var_index.md file, which serves as an index of all variables across domains, providing a comprehensive overview of the available data and metadata.
 
 ## Common tasks
+
+- 
 
 ### Build 
 

@@ -2,11 +2,13 @@
 
 ## Naming conventions
 
+- DDI stands for Dementia Disease Initiation, the name of the study.
+
 ### Suffixes
 - `_text` → human-readable label (not for modeling)
 - `_date` → date of measurement
 - `_age` → age at measurement
-- `_norm` → normalized value (lab-specific reference)
+- `_norm` → flag indicating whether a value is considered normal or abnormal based on predefined thresholds
 - `_mean`, `_cv` → assay summary statistics
 - `_plate` → assay batch identifier
 
@@ -20,8 +22,14 @@
 - `vosp_` → visuospatial tests
 - `cdr_` → Clinical Dementia Rating
 - `moca_` → MoCA
-- `ugot_`, `msd_`, `simoa_` → assay platforms
-- `amypet_`, `mri_`, `petct_`, `dat_` → imaging modalities
+- `ugot_` → University of Gothenburg assays
+- `ahus_` → Akershus University Hospital assays
+- `msd_` → Meso Scale Discovery assays
+- `simoa_` → Single Molecule Array assays
+- `amypet_` → amyloid PET imaging
+- `mri_` → MRI imaging
+- `petct_` → PET/CT imaging
+- `dat_` → DAT imaging
 
 ---
 
@@ -73,7 +81,7 @@ Rule:
 ## Encoding assumptions
 
 - Missing values → null
-- Boolean variables → {0,1} unless otherwise specified
+- Boolean variables → {0,1} and {"true","false"} (consistent within variable)
 - Categorical codes → defined in domain files
 
 ---
@@ -92,6 +100,5 @@ Rule:
 ## Quality checks (for analysis)
 
 - Validate value ranges for biomarkers
-- Check normalization flags (`*_norm`)
 - Inspect batch effects (`*_plate`)
 - Confirm visit ordering before longitudinal operations

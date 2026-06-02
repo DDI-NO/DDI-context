@@ -46,4 +46,5 @@ Each row represents one subject visit.
 ## Key identifiers
 - `subject_label`: unique subject identifier
 - `visit_id`: visit index (ordered)
-- `label`: experiment instance identifier (XNAT)
+- `<prefix>_label`: experiment instance identifier (XNAT), e.g., `csf_label`, `mri_label`
+- `<prefix>_date`: date of experiment (if applicable)

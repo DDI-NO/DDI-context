@@ -5,6 +5,10 @@
   - Age
   - age
   - AGE
+  - participant age
+  - subject age
+  - age at Amyloid-PET
+  - age at assessment
   level: visit
   type: numeric
 - name: amypet_conclu
@@ -15,8 +19,12 @@
   - conclusion
   - AMYPET_CONCLU
   - amypet_conclu
+  - overall interpretation
+  - Amyloid-PET interpretation
+  - Amyloid PET result
+  - amyloid status
   level: visit
-  type: text
+  type: numeric
 - name: amypet_prev_date
   domain: amypet
   file: context/domains/amypet.md
@@ -25,6 +33,10 @@
   - previous date
   - AMYPET_PREV_DATE
   - amypet_prev_date
+  - date of previous PET used for comparison
+  - previous PET date
+  - prior PET date
+  - comparison PET date
   level: visit
   type: date
 - name: amypet_tracer
@@ -35,6 +47,10 @@
   - tracer
   - AMYPET_TRACER
   - amypet_tracer
+  - radiotracer
+  - PET tracer
+  - Amyloid-PET tracer
+  - amyloid tracer
   level: visit
   type: text
 - name: amypet_tracer_other
@@ -45,6 +61,10 @@
   - tracer other
   - AMYPET_TRACER_OTHER
   - amypet_tracer_other
+  - Tracer (other)
+  - other tracer
+  - other radiotracer
+  - specify other tracer
   level: visit
   type: text
 - name: date
@@ -54,8 +74,557 @@
   - Date
   - date
   - DATE
+  - Date Amyloid-PET
+  - Amyloid-PET date
+  - Amyloid PET date
+  - assessment date
   level: visit
   type: date
+- name: ashs_icv
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - IntraCranialVol
+  - intracranialvol
+  - ASHS_ICV
+  - ashs_icv
+  level: visit
+  type: numeric
+- name: atlas
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - atlas
+  - ATLAS
+  - Atlas
+  level: visit
+  type: text
+- name: date
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Date
+  - date
+  - DATE
+  level: visit
+  type: date
+- name: leftheuranteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Anterior Hippocampus volume
+  - left heur anterior hippocampus volume
+  - _LEFTHEURANTERIORHIPPOCAMPUS
+  - _leftheuranteriorhippocampus
+  - leftheuranteriorhippocampus
+  level: visit
+  type: numeric
+- name: leftheurbr35
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Br35 volume
+  - left heur br35 volume
+  - _LEFTHEURBR35
+  - _leftheurbr35
+  - leftheurbr35
+  level: visit
+  type: numeric
+- name: leftheurbr36
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Br36 volume
+  - left heur br36 volume
+  - _LEFTHEURBR36
+  - _leftheurbr36
+  - leftheurbr36
+  level: visit
+  type: numeric
+- name: leftheurcolsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur ColSul volume
+  - left heur colsul volume
+  - _LEFTHEURCOLSUL
+  - _leftheurcolsul
+  - leftheurcolsul
+  level: visit
+  type: numeric
+- name: leftheurerc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur ERC volume
+  - left heur erc volume
+  - _LEFTHEURERC
+  - _leftheurerc
+  - leftheurerc
+  level: visit
+  type: numeric
+- name: leftheurmeninges
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Meninges volume
+  - left heur meninges volume
+  - _LEFTHEURMENINGES
+  - _leftheurmeninges
+  - leftheurmeninges
+  level: visit
+  type: numeric
+- name: leftheurmeningesphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Meninges PHC volume
+  - left heur meninges phc volume
+  - _LEFTHEURMENINGESPHC
+  - _leftheurmeningesphc
+  - leftheurmeningesphc
+  level: visit
+  type: numeric
+- name: leftheurmisc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Misc volume
+  - left heur misc volume
+  - _LEFTHEURMISC
+  - _leftheurmisc
+  - leftheurmisc
+  level: visit
+  type: numeric
+- name: leftheurotsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur OTSul volume
+  - left heur otsul volume
+  - _LEFTHEUROTSUL
+  - _leftheurotsul
+  - leftheurotsul
+  level: visit
+  type: numeric
+- name: leftheurphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur PHC volume
+  - left heur phc volume
+  - _LEFTHEURPHC
+  - _leftheurphc
+  - leftheurphc
+  level: visit
+  type: numeric
+- name: leftheurposteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Heur Posterior Hippocampus volume
+  - left heur posterior hippocampus volume
+  - _LEFTHEURPOSTERIORHIPPOCAMPUS
+  - _leftheurposteriorhippocampus
+  - leftheurposteriorhippocampus
+  level: visit
+  type: numeric
+- name: leftrawanteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Anterior hippocampus volume
+  - left raw anterior hippocampus volume
+  - _LEFTRAWANTERIORHIPPOCAMPUS
+  - _leftrawanteriorhippocampus
+  - leftrawanteriorhippocampus
+  level: visit
+  type: numeric
+- name: leftrawbr35
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Br35 volume
+  - left raw br35 volume
+  - _LEFTRAWBR35
+  - _leftrawbr35
+  - leftrawbr35
+  level: visit
+  type: numeric
+- name: leftrawbr36
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Br36 volume
+  - left raw br36 volume
+  - _LEFTRAWBR36
+  - _leftrawbr36
+  - leftrawbr36
+  level: visit
+  type: numeric
+- name: leftrawcolsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw ColSul volume
+  - left raw colsul volume
+  - _LEFTRAWCOLSUL
+  - _leftrawcolsul
+  - leftrawcolsul
+  level: visit
+  type: numeric
+- name: leftrawerc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw ERC volume
+  - left raw erc volume
+  - _LEFTRAWERC
+  - _leftrawerc
+  - leftrawerc
+  level: visit
+  type: numeric
+- name: leftrawmeninges
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Meninges volume
+  - left raw meninges volume
+  - _LEFTRAWMENINGES
+  - _leftrawmeninges
+  - leftrawmeninges
+  level: visit
+  type: numeric
+- name: leftrawmeningesphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Meninges PHC volume
+  - left raw meninges phc volume
+  - _LEFTRAWMENINGESPHC
+  - _leftrawmeningesphc
+  - leftrawmeningesphc
+  level: visit
+  type: numeric
+- name: leftrawmisc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Misc volume
+  - left raw misc volume
+  - _LEFTRAWMISC
+  - _leftrawmisc
+  - leftrawmisc
+  level: visit
+  type: numeric
+- name: leftrawotsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw OTSul volume
+  - left raw otsul volume
+  - _LEFTRAWOTSUL
+  - _leftrawotsul
+  - leftrawotsul
+  level: visit
+  type: numeric
+- name: leftrawphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw PHC volume
+  - left raw phc volume
+  - _LEFTRAWPHC
+  - _leftrawphc
+  - leftrawphc
+  level: visit
+  type: numeric
+- name: leftrawposteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Left Raw Posterior hippocampus volume
+  - left raw posterior hippocampus volume
+  - _LEFTRAWPOSTERIORHIPPOCAMPUS
+  - _leftrawposteriorhippocampus
+  - leftrawposteriorhippocampus
+  level: visit
+  type: numeric
+- name: qc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - QC
+  - qc
+  - Qc
+  level: visit
+  type: text
+- name: rightheuranteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Anterior hippocampus volume
+  - right heur anterior hippocampus volume
+  - _RIGHTHEURANTERIORHIPPOCAMPUS
+  - _rightheuranteriorhippocampus
+  - rightheuranteriorhippocampus
+  level: visit
+  type: numeric
+- name: rightheurbr35
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Br35 volume
+  - right heur br35 volume
+  - _RIGHTHEURBR35
+  - _rightheurbr35
+  - rightheurbr35
+  level: visit
+  type: numeric
+- name: rightheurbr36
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Br36 volume
+  - right heur br36 volume
+  - _RIGHTHEURBR36
+  - _rightheurbr36
+  - rightheurbr36
+  level: visit
+  type: numeric
+- name: rightheurcolsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur ColSul volume
+  - right heur colsul volume
+  - _RIGHTHEURCOLSUL
+  - _rightheurcolsul
+  - rightheurcolsul
+  level: visit
+  type: numeric
+- name: rightheurerc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur ERC volume
+  - right heur erc volume
+  - _RIGHTHEURERC
+  - _rightheurerc
+  - rightheurerc
+  level: visit
+  type: numeric
+- name: rightheurmeninges
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Meninges volume
+  - right heur meninges volume
+  - _RIGHTHEURMENINGES
+  - _rightheurmeninges
+  - rightheurmeninges
+  level: visit
+  type: numeric
+- name: rightheurmeningesphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Meninges PHC volume
+  - right heur meninges phc volume
+  - _RIGHTHEURMENINGESPHC
+  - _rightheurmeningesphc
+  - rightheurmeningesphc
+  level: visit
+  type: numeric
+- name: rightheurmisc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Misc volume
+  - right heur misc volume
+  - _RIGHTHEURMISC
+  - _rightheurmisc
+  - rightheurmisc
+  level: visit
+  type: numeric
+- name: rightheurotsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur OTSul volume
+  - right heur otsul volume
+  - _RIGHTHEUROTSUL
+  - _rightheurotsul
+  - rightheurotsul
+  level: visit
+  type: numeric
+- name: rightheurphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur PHC volume
+  - right heur phc volume
+  - _RIGHTHEURPHC
+  - _rightheurphc
+  - rightheurphc
+  level: visit
+  type: numeric
+- name: rightheurposteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Heur Posterior hippocampus volume
+  - right heur posterior hippocampus volume
+  - _RIGHTHEURPOSTERIORHIPPOCAMPUS
+  - _rightheurposteriorhippocampus
+  - rightheurposteriorhippocampus
+  level: visit
+  type: numeric
+- name: rightrawanteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Anterior hippocampus volume
+  - right raw anterior hippocampus volume
+  - _RIGHTRAWANTERIORHIPPOCAMPUS
+  - _rightrawanteriorhippocampus
+  - rightrawanteriorhippocampus
+  level: visit
+  type: numeric
+- name: rightrawbr35
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Br35 volume
+  - right raw br35 volume
+  - _RIGHTRAWBR35
+  - _rightrawbr35
+  - rightrawbr35
+  level: visit
+  type: numeric
+- name: rightrawbr36
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Br36 volume
+  - right raw br36 volume
+  - _RIGHTRAWBR36
+  - _rightrawbr36
+  - rightrawbr36
+  level: visit
+  type: numeric
+- name: rightrawcolsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw ColSul volume
+  - right raw colsul volume
+  - _RIGHTRAWCOLSUL
+  - _rightrawcolsul
+  - rightrawcolsul
+  level: visit
+  type: numeric
+- name: rightrawerc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw ERC volume
+  - right raw erc volume
+  - _RIGHTRAWERC
+  - _rightrawerc
+  - rightrawerc
+  level: visit
+  type: numeric
+- name: rightrawmeninges
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Meninges volume
+  - right raw meninges volume
+  - _RIGHTRAWMENINGES
+  - _rightrawmeninges
+  - rightrawmeninges
+  level: visit
+  type: numeric
+- name: rightrawmeningesphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Meninges PHC volume
+  - right raw meninges phc volume
+  - _RIGHTRAWMENINGESPHC
+  - _rightrawmeningesphc
+  - rightrawmeningesphc
+  level: visit
+  type: numeric
+- name: rightrawmisc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Misc volume
+  - right raw misc volume
+  - _RIGHTRAWMISC
+  - _rightrawmisc
+  - rightrawmisc
+  level: visit
+  type: numeric
+- name: rightrawotsul
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw OTSul volume
+  - right raw otsul volume
+  - _RIGHTRAWOTSUL
+  - _rightrawotsul
+  - rightrawotsul
+  level: visit
+  type: numeric
+- name: rightrawphc
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw PHC volume
+  - right raw phc volume
+  - _RIGHTRAWPHC
+  - _rightrawphc
+  - rightrawphc
+  level: visit
+  type: numeric
+- name: rightrawposteriorhippocampus
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Right Raw Posterior hippocampus volume
+  - right raw posterior hippocampus volume
+  - _RIGHTRAWPOSTERIORHIPPOCAMPUS
+  - _rightrawposteriorhippocampus
+  - rightrawposteriorhippocampus
+  level: visit
+  type: numeric
+- name: t1
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Included_T1
+  - included_t1
+  - Included T1
+  - included t1
+  - T1
+  - t1
+  level: visit
+  type: text
+- name: t2
+  domain: ashs
+  file: context/domains/ashs.md
+  synonyms:
+  - Included_T2
+  - included_t2
+  - Included T2
+  - included t2
+  - T2
+  - t2
+  level: visit
+  type: text
 - name: age
   domain: bioch
   file: context/domains/bioch.md
@@ -63,6 +632,9 @@
   - Age
   - age
   - AGE
+  - participant age
+  - subject age
+  - age at biochemistry assessment
   level: visit
   type: numeric
 - name: bl_alat
@@ -73,8 +645,11 @@
   - s-alat
   - Bl_ALAT
   - bl_alat
+  - alanine aminotransferase
+  - ALT
+  - serum ALAT
   level: visit
-  type: text
+  type: numeric
 - name: bl_alatnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -83,8 +658,11 @@
   - s-alat within normal value
   - Bl_ALATNorm
   - bl_alatnorm
+  - ALAT within normal range
+  - ALAT normal range
+  - ALAT reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_albcorrca
   domain: bioch
   file: context/domains/bioch.md
@@ -93,8 +671,11 @@
   - s-ca, albumin corrected
   - Bl_AlbcorrCa
   - bl_albcorrca
+  - albumin corrected calcium
+  - corrected calcium
+  - corrected serum calcium
   level: visit
-  type: text
+  type: numeric
 - name: bl_albcorrcanorm
   domain: bioch
   file: context/domains/bioch.md
@@ -103,8 +684,11 @@
   - s-ca, albumin corrected within normal value
   - Bl_AlbcorrCaNorm
   - bl_albcorrcanorm
+  - albumin corrected calcium within normal range
+  - albumin corrected calcium normal range
+  - albumin corrected calcium reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_albumin
   domain: bioch
   file: context/domains/bioch.md
@@ -113,8 +697,11 @@
   - s-albumin
   - Bl_Albumin
   - bl_albumin
+  - albumin
+  - serum albumin
+  - blood albumin
   level: visit
-  type: text
+  type: numeric
 - name: bl_albuminnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -123,8 +710,11 @@
   - s-albumin within normal value
   - Bl_AlbuminNorm
   - bl_albuminnorm
+  - albumin within normal range
+  - albumin normal range
+  - albumin reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_alp
   domain: bioch
   file: context/domains/bioch.md
@@ -133,8 +723,11 @@
   - s-alp
   - Bl_ALP
   - bl_alp
+  - alkaline phosphatase
+  - ALP
+  - serum ALP
   level: visit
-  type: text
+  type: numeric
 - name: bl_alpnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -143,8 +736,11 @@
   - s-alp within normal value
   - Bl_ALPNorm
   - bl_alpnorm
+  - ALP within normal range
+  - ALP normal range
+  - ALP reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_apoe
   domain: bioch
   file: context/domains/bioch.md
@@ -153,6 +749,9 @@
   - b-apoe-genotype
   - Bl_ApoE
   - bl_apoe
+  - APOE
+  - apolipoprotein E genotype
+  - ApoE genotype
   level: visit
   type: text
 - name: bl_cdt
@@ -163,8 +762,10 @@
   - cdt
   - Bl_CDT
   - bl_cdt
+  - carbohydrate-deficient transferrin
+  - transferrin glycoform
   level: visit
-  type: text
+  type: numeric
 - name: bl_cdtnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -173,8 +774,11 @@
   - cdt within normal value
   - Bl_CDTNorm
   - bl_cdtnorm
+  - CDT within normal range
+  - CDT normal range
+  - CDT reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_crp
   domain: bioch
   file: context/domains/bioch.md
@@ -183,8 +787,11 @@
   - s-crp (mg/l)
   - Bl_CRP
   - bl_crp
+  - C-reactive protein
+  - CRP
+  - serum CRP
   level: visit
-  type: text
+  type: numeric
 - name: bl_crpnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -193,8 +800,11 @@
   - s-crp (mg/l) within normal value
   - Bl_CRPNorm
   - bl_crpnorm
+  - C-reactive protein within normal range
+  - C-reactive protein normal range
+  - C-reactive protein reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_diffnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -203,8 +813,11 @@
   - b-diff.count within normal value
   - Bl_DiffNorm
   - bl_diffnorm
+  - differential count within normal range
+  - differential count normal range
+  - differential count reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_ferritin
   domain: bioch
   file: context/domains/bioch.md
@@ -213,8 +826,11 @@
   - s-ferritin
   - Bl_Ferritin
   - bl_ferritin
+  - ferritin
+  - serum ferritin
+  - iron stores
   level: visit
-  type: text
+  type: numeric
 - name: bl_ferritinnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -223,8 +839,11 @@
   - s-ferritin within normal value
   - Bl_FerritinNorm
   - bl_ferritinnorm
+  - ferritin within normal range
+  - ferritin normal range
+  - ferritin reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_folat
   domain: bioch
   file: context/domains/bioch.md
@@ -233,8 +852,11 @@
   - s-folat nmol/l
   - Bl_Folat
   - bl_folat
+  - folate
+  - serum folate
+  - folic acid
   level: visit
-  type: text
+  type: numeric
 - name: bl_folatnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -243,8 +865,11 @@
   - s-folat nmol/l within normal value
   - Bl_FolatNorm
   - bl_folatnorm
+  - folate within normal range
+  - folate normal range
+  - folate reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_ft4
   domain: bioch
   file: context/domains/bioch.md
@@ -253,8 +878,11 @@
   - s-ft4
   - Bl_fT4
   - bl_ft4
+  - free T4
+  - thyroxine free T4
+  - fT4
   level: visit
-  type: text
+  type: numeric
 - name: bl_ft4norm
   domain: bioch
   file: context/domains/bioch.md
@@ -263,8 +891,11 @@
   - s-ft4 within normal value
   - Bl_fT4Norm
   - bl_ft4norm
+  - free T4 within normal range
+  - free T4 normal range
+  - free T4 reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_gfr
   domain: bioch
   file: context/domains/bioch.md
@@ -273,8 +904,11 @@
   - gfr
   - Bl_GFR
   - bl_gfr
+  - glomerular filtration rate
+  - estimated GFR
+  - eGFR
   level: visit
-  type: text
+  type: numeric
 - name: bl_gfrnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -283,8 +917,11 @@
   - gfr within normal value
   - Bl_GFRNorm
   - bl_gfrnorm
+  - GFR within normal range
+  - GFR normal range
+  - GFR reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_glu
   domain: bioch
   file: context/domains/bioch.md
@@ -293,8 +930,11 @@
   - s-glucose mmol/l
   - Bl_Glu
   - bl_glu
+  - glucose
+  - serum glucose
+  - blood glucose
   level: visit
-  type: text
+  type: numeric
 - name: bl_glunorm
   domain: bioch
   file: context/domains/bioch.md
@@ -303,8 +943,11 @@
   - s-glucose mmol/l within normal value
   - Bl_GluNorm
   - bl_glunorm
+  - glucose within normal range
+  - glucose normal range
+  - glucose reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_hb
   domain: bioch
   file: context/domains/bioch.md
@@ -313,8 +956,11 @@
   - b-hemoglobin g/dl
   - Bl_Hb
   - bl_hb
+  - hemoglobin
+  - blood hemoglobin
+  - Hb
   level: visit
-  type: text
+  type: numeric
 - name: bl_hba1c
   domain: bioch
   file: context/domains/bioch.md
@@ -323,8 +969,11 @@
   - b-hba1c percentage
   - Bl_HbA1c
   - bl_hba1c
+  - HbA1c
+  - glycated hemoglobin
+  - hemoglobin A1c
   level: visit
-  type: text
+  type: numeric
 - name: bl_hba1cnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -333,8 +982,11 @@
   - b-hba1c within normal value
   - Bl_HbA1cNorm
   - bl_hba1cnorm
+  - HbA1c within normal range
+  - HbA1c normal range
+  - HbA1c reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_hbnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -343,8 +995,11 @@
   - b-hemoglobin within normal value
   - Bl_HbNorm
   - bl_hbnorm
+  - hemoglobin within normal range
+  - hemoglobin normal range
+  - hemoglobin reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_hct
   domain: bioch
   file: context/domains/bioch.md
@@ -353,8 +1008,11 @@
   - b-hematocrit
   - Bl_Hct
   - bl_hct
+  - hematocrit
+  - blood hematocrit
+  - packed cell volume
   level: visit
-  type: text
+  type: numeric
 - name: bl_hctnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -363,8 +1021,11 @@
   - b-hematocrit within normal value
   - Bl_HctNorm
   - bl_hctnorm
+  - hematocrit within normal range
+  - hematocrit normal range
+  - hematocrit reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_hdl
   domain: bioch
   file: context/domains/bioch.md
@@ -373,8 +1034,11 @@
   - s-hdl
   - Bl_HDL
   - bl_hdl
+  - HDL cholesterol
+  - high-density lipoprotein
+  - HDL
   level: visit
-  type: text
+  type: numeric
 - name: bl_hdlnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -383,8 +1047,11 @@
   - s-hdl within normal value
   - Bl_HDLNorm
   - bl_hdlnorm
+  - HDL cholesterol within normal range
+  - HDL cholesterol normal range
+  - HDL cholesterol reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_homocyst
   domain: bioch
   file: context/domains/bioch.md
@@ -393,8 +1060,11 @@
   - s-homocystein
   - Bl_Homocyst
   - bl_homocyst
+  - homocysteine
+  - serum homocysteine
+  - homocystein
   level: visit
-  type: text
+  type: numeric
 - name: bl_homocystnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -403,8 +1073,11 @@
   - s-homocystein within normal value
   - Bl_HomocystNorm
   - bl_homocystnorm
+  - homocysteine within normal range
+  - homocysteine normal range
+  - homocysteine reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_k
   domain: bioch
   file: context/domains/bioch.md
@@ -413,8 +1086,11 @@
   - s-k
   - Bl_K
   - bl_k
+  - potassium
+  - serum potassium
+  - K
   level: visit
-  type: text
+  type: numeric
 - name: bl_knorm
   domain: bioch
   file: context/domains/bioch.md
@@ -423,8 +1099,11 @@
   - s-k within normal value
   - Bl_KNorm
   - bl_knorm
+  - potassium within normal range
+  - potassium normal range
+  - potassium reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_kreatinin
   domain: bioch
   file: context/domains/bioch.md
@@ -433,8 +1112,11 @@
   - s-kreatinin
   - Bl_Kreatinin
   - bl_kreatinin
+  - creatinine
+  - serum creatinine
+  - kreatinin
   level: visit
-  type: text
+  type: numeric
 - name: bl_kreatininnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -443,8 +1125,11 @@
   - s-kreatinin within normal value
   - Bl_KreatininNorm
   - bl_kreatininnorm
+  - creatinine within normal range
+  - creatinine normal range
+  - creatinine reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_ldl
   domain: bioch
   file: context/domains/bioch.md
@@ -453,8 +1138,11 @@
   - s-ldl
   - Bl_LDL
   - bl_ldl
+  - LDL cholesterol
+  - low-density lipoprotein
+  - LDL
   level: visit
-  type: text
+  type: numeric
 - name: bl_ldlnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -463,8 +1151,11 @@
   - s-ldl within normal value
   - Bl_LDLNorm
   - bl_ldlnorm
+  - LDL cholesterol within normal range
+  - LDL cholesterol normal range
+  - LDL cholesterol reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_leukoc
   domain: bioch
   file: context/domains/bioch.md
@@ -473,8 +1164,11 @@
   - b-leukocytes
   - Bl_Leukoc
   - bl_leukoc
+  - leukocytes
+  - white blood cell count
+  - WBC
   level: visit
-  type: text
+  type: numeric
 - name: bl_leukocnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -483,8 +1177,11 @@
   - b-leukocytes within normal value
   - Bl_LeukocNorm
   - bl_leukocnorm
+  - leukocytes within normal range
+  - leukocytes normal range
+  - leukocytes reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_mma
   domain: bioch
   file: context/domains/bioch.md
@@ -493,8 +1190,11 @@
   - s-mma
   - Bl_MMA
   - bl_mma
+  - methylmalonic acid
+  - MMA
+  - serum MMA
   level: visit
-  type: text
+  type: numeric
 - name: bl_mmanorm
   domain: bioch
   file: context/domains/bioch.md
@@ -503,8 +1203,11 @@
   - s-mma within normal value
   - Bl_MMANorm
   - bl_mmanorm
+  - methylmalonic acid within normal range
+  - methylmalonic acid normal range
+  - methylmalonic acid reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_na
   domain: bioch
   file: context/domains/bioch.md
@@ -513,8 +1216,11 @@
   - s-na
   - Bl_Na
   - bl_na
+  - sodium
+  - serum sodium
+  - Na
   level: visit
-  type: text
+  type: numeric
 - name: bl_nanorm
   domain: bioch
   file: context/domains/bioch.md
@@ -523,8 +1229,11 @@
   - s-na within normal value
   - Bl_NaNorm
   - bl_nanorm
+  - sodium within normal range
+  - sodium normal range
+  - sodium reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_probnp
   domain: bioch
   file: context/domains/bioch.md
@@ -533,8 +1242,11 @@
   - s-probnp
   - Bl_proBNP
   - bl_probnp
+  - proBNP
+  - pro-BNP
+  - serum proBNP
   level: visit
-  type: text
+  type: numeric
 - name: bl_probnpnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -543,8 +1255,11 @@
   - s-probnp within normal value
   - Bl_proBNPNorm
   - bl_probnpnorm
+  - proBNP within normal range
+  - proBNP normal range
+  - proBNP reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_sr
   domain: bioch
   file: context/domains/bioch.md
@@ -553,8 +1268,11 @@
   - b-sr mm/hour
   - Bl_SR
   - bl_sr
+  - sedimentation rate
+  - erythrocyte sedimentation rate
+  - ESR
   level: visit
-  type: text
+  type: numeric
 - name: bl_srnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -563,8 +1281,11 @@
   - b-sr mm/hour within normal value
   - Bl_SRNorm
   - bl_srnorm
+  - sedimentation rate within normal range
+  - sedimentation rate normal range
+  - sedimentation rate reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_totalca
   domain: bioch
   file: context/domains/bioch.md
@@ -573,6 +1294,9 @@
   - s-ca, total
   - Bl_TotalCa
   - bl_totalca
+  - total calcium
+  - serum calcium
+  - calcium total
   level: visit
   type: numeric
 - name: bl_totalcanorm
@@ -583,6 +1307,9 @@
   - s-ca, total within normal value
   - Bl_TotalCaNorm
   - bl_totalcanorm
+  - total calcium within normal range
+  - total calcium normal range
+  - total calcium reference range
   level: visit
   type: numeric
 - name: bl_totchol
@@ -593,8 +1320,11 @@
   - s-cholesterol, total
   - Bl_TotChol
   - bl_totchol
+  - total cholesterol
+  - serum cholesterol
+  - cholesterol total
   level: visit
-  type: text
+  type: numeric
 - name: bl_totcholnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -603,8 +1333,11 @@
   - s-cholesterol, total within normal value
   - Bl_TotCholNorm
   - bl_totcholnorm
+  - total cholesterol within normal range
+  - total cholesterol normal range
+  - total cholesterol reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_triglys
   domain: bioch
   file: context/domains/bioch.md
@@ -613,8 +1346,11 @@
   - s-triglycerides
   - Bl_Triglys
   - bl_triglys
+  - triglycerides
+  - serum triglycerides
+  - triglyceride level
   level: visit
-  type: text
+  type: numeric
 - name: bl_triglysnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -623,8 +1359,11 @@
   - s-triglycerides within normal value
   - Bl_TriglysNorm
   - bl_triglysnorm
+  - triglycerides within normal range
+  - triglycerides normal range
+  - triglycerides reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_tsh
   domain: bioch
   file: context/domains/bioch.md
@@ -633,8 +1372,11 @@
   - s-tsh
   - Bl_TSH
   - bl_tsh
+  - thyroid-stimulating hormone
+  - thyrotropin
+  - TSH
   level: visit
-  type: text
+  type: numeric
 - name: bl_tshnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -643,8 +1385,11 @@
   - s-tsh within normal value
   - Bl_TSHNorm
   - bl_tshnorm
+  - TSH within normal range
+  - TSH normal range
+  - TSH reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitb12
   domain: bioch
   file: context/domains/bioch.md
@@ -653,8 +1398,11 @@
   - s-vitamin b12 (pmol/l)
   - Bl_VitB12
   - bl_vitb12
+  - vitamin B12
+  - serum vitamin B12
+  - cobalamin
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitb12norm
   domain: bioch
   file: context/domains/bioch.md
@@ -663,8 +1411,11 @@
   - s-vitamin b12 (pmol/l) within normal value
   - Bl_VitB12Norm
   - bl_vitb12norm
+  - vitamin B12 within normal range
+  - vitamin B12 normal range
+  - vitamin B12 reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitd
   domain: bioch
   file: context/domains/bioch.md
@@ -673,8 +1424,11 @@
   - s-vitamin d 25-oh-d
   - Bl_VitD
   - bl_vitd
+  - 25-hydroxyvitamin D
+  - vitamin D 25-OH
+  - serum vitamin D
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitd1_25
   domain: bioch
   file: context/domains/bioch.md
@@ -683,8 +1437,11 @@
   - s-vitamin d 1,25-oh2-d
   - Bl_VitD1_25
   - bl_vitd1_25
+  - 1,25-dihydroxyvitamin D
+  - calcitriol
+  - vitamin D 1,25-OH2
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitd1_25norm
   domain: bioch
   file: context/domains/bioch.md
@@ -693,8 +1450,11 @@
   - s-vitamin d 1,25-oh2-d within normal value
   - Bl_VitD1_25Norm
   - bl_vitd1_25norm
+  - 1,25-dihydroxyvitamin D within normal range
+  - 1,25-dihydroxyvitamin D normal range
+  - 1,25-dihydroxyvitamin D reference range
   level: visit
-  type: text
+  type: numeric
 - name: bl_vitdnorm
   domain: bioch
   file: context/domains/bioch.md
@@ -703,8 +1463,11 @@
   - s-vitamin d 25-oh-d within normal value
   - Bl_VitDNorm
   - bl_vitdnorm
+  - 25-hydroxyvitamin D within normal range
+  - 25-hydroxyvitamin D normal range
+  - 25-hydroxyvitamin D reference range
   level: visit
-  type: text
+  type: numeric
 - name: date
   domain: bioch
   file: context/domains/bioch.md
@@ -712,6 +1475,9 @@
   - Date
   - date
   - DATE
+  - biochemistry date
+  - blood biochemistry date
+  - assessment date
   level: visit
   type: date
 - name: label
@@ -721,6 +1487,9 @@
   - Label
   - label
   - LABEL
+  - record label
+  - biochemistry label
+  - biochemistry record label
   level: visit
   type: text
 - name: plgf_plasma_cv
@@ -732,6 +1501,9 @@
   - PlGF plasma CV
   - plgf plasma cv
   - PlGF_plasma_cv
+  - PlGF plasma coefficient of variation
+  - placental growth factor plasma CV
+  - placental growth factor plasma assay CV
   level: visit
   type: numeric
 - name: plgf_plasma_date
@@ -742,6 +1514,9 @@
   - plgf_plasma_date
   - PlGF plasma date
   - plgf plasma date
+  - PlGF plasma analysis date
+  - placental growth factor plasma date analyzed
+  - placental growth factor plasma assay date
   level: visit
   type: date
 - name: plgf_plasma_mean
@@ -752,6 +1527,8 @@
   - plgf_plasma_mean
   - PlGF plasma mean
   - plgf plasma mean
+  - placental growth factor plasma concentration
+  - placental growth factor plasma average
   level: visit
   type: numeric
 - name: plgf_plasma_plate
@@ -762,8 +1539,11 @@
   - plgf_plasma_plate
   - PlGF plasma plate
   - plgf plasma plate
+  - PlGF plasma assay plate
+  - placental growth factor plasma plate number
+  - placental growth factor plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: simoa_20_x_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -772,6 +1552,9 @@
   - simoa_20_x_plasma_cv
   - simoa 20 x plasma CV
   - simoa 20 x plasma cv
+  - SIMOA x20 plasma coefficient of variation
+  - x20 plasma CV
+  - x20 plasma assay CV
   level: visit
   type: numeric
 - name: simoa_20_x_plasma_date
@@ -782,6 +1565,9 @@
   - simoa 20 x plasma date
   - Simoa 20 X Plasma Date
   - SIMOA_20_X_PLASMA_DATE
+  - SIMOA x20 plasma analysis date
+  - x20 plasma date analyzed
+  - x20 plasma assay date
   level: visit
   type: date
 - name: simoa_20_x_plasma_mean
@@ -792,6 +1578,9 @@
   - simoa 20 x plasma mean
   - Simoa 20 X Plasma Mean
   - SIMOA_20_X_PLASMA_MEAN
+  - SIMOA x20 plasma mean
+  - x20 plasma concentration
+  - x20 plasma average
   level: visit
   type: numeric
 - name: simoa_20_x_plasma_plate
@@ -802,8 +1591,11 @@
   - simoa 20 x plasma plate
   - Simoa 20 X Plasma Plate
   - SIMOA_20_X_PLASMA_PLATE
+  - SIMOA x20 plasma assay plate
+  - x20 plasma plate number
+  - x20 plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: simoa_nfl_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -812,6 +1604,9 @@
   - simoa_nfl_plasma_cv
   - simoa nfl plasma CV
   - simoa nfl plasma cv
+  - SIMOA NfL plasma coefficient of variation
+  - NfL plasma CV
+  - NfL plasma assay CV
   level: visit
   type: numeric
 - name: simoa_nfl_plasma_date
@@ -822,6 +1617,9 @@
   - simoa nfl plasma date
   - Simoa Nfl Plasma Date
   - SIMOA_NFL_PLASMA_DATE
+  - SIMOA NfL plasma analysis date
+  - NfL plasma date analyzed
+  - NfL plasma assay date
   level: visit
   type: date
 - name: simoa_nfl_plasma_mean
@@ -832,6 +1630,8 @@
   - simoa nfl plasma mean
   - Simoa Nfl Plasma Mean
   - SIMOA_NFL_PLASMA_MEAN
+  - NfL plasma concentration
+  - NfL plasma average
   level: visit
   type: numeric
 - name: simoa_nfl_plasma_plate
@@ -842,8 +1642,11 @@
   - simoa nfl plasma plate
   - Simoa Nfl Plasma Plate
   - SIMOA_NFL_PLASMA_PLATE
+  - SIMOA NfL plasma assay plate
+  - NfL plasma plate number
+  - NfL plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: simoa_ptau181_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -853,6 +1656,9 @@
   - simoa pTau181 plasma CV
   - simoa ptau181 plasma cv
   - simoa_pTau181_plasma_cv
+  - SIMOA pTau181 plasma coefficient of variation
+  - pTau181 plasma CV
+  - pTau181 plasma assay CV
   level: visit
   type: numeric
 - name: simoa_ptau181_plasma_date
@@ -863,6 +1669,9 @@
   - simoa_ptau181_plasma_date
   - simoa pTau181 plasma date
   - simoa ptau181 plasma date
+  - SIMOA pTau181 plasma analysis date
+  - pTau181 plasma date analyzed
+  - pTau181 plasma assay date
   level: visit
   type: date
 - name: simoa_ptau181_plasma_mean
@@ -873,6 +1682,8 @@
   - simoa_ptau181_plasma_mean
   - simoa pTau181 plasma mean
   - simoa ptau181 plasma mean
+  - pTau181 plasma concentration
+  - pTau181 plasma average
   level: visit
   type: numeric
 - name: simoa_ptau181_plasma_plate
@@ -883,8 +1694,11 @@
   - simoa_ptau181_plasma_plate
   - simoa pTau181 plasma plate
   - simoa ptau181 plasma plate
+  - SIMOA pTau181 plasma assay plate
+  - pTau181 plasma plate number
+  - pTau181 plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: simoa_x_34_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -893,6 +1707,9 @@
   - simoa_x_34_plasma_cv
   - simoa x 34 plasma CV
   - simoa x 34 plasma cv
+  - SIMOA x34 plasma coefficient of variation
+  - x34 plasma CV
+  - x34 plasma assay CV
   level: visit
   type: numeric
 - name: simoa_x_34_plasma_date
@@ -903,6 +1720,9 @@
   - simoa x 34 plasma date
   - Simoa X 34 Plasma Date
   - SIMOA_X_34_PLASMA_DATE
+  - SIMOA x34 plasma analysis date
+  - x34 plasma date analyzed
+  - x34 plasma assay date
   level: visit
   type: date
 - name: simoa_x_34_plasma_mean
@@ -913,6 +1733,9 @@
   - simoa x 34 plasma mean
   - Simoa X 34 Plasma Mean
   - SIMOA_X_34_PLASMA_MEAN
+  - SIMOA x34 plasma mean
+  - x34 plasma concentration
+  - x34 plasma average
   level: visit
   type: numeric
 - name: simoa_x_34_plasma_plate
@@ -923,8 +1746,11 @@
   - simoa x 34 plasma plate
   - Simoa X 34 Plasma Plate
   - SIMOA_X_34_PLASMA_PLATE
+  - SIMOA x34 plasma assay plate
+  - x34 plasma plate number
+  - x34 plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: simoa_x_40_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -933,6 +1759,9 @@
   - simoa_x_40_plasma_cv
   - simoa x 40 plasma CV
   - simoa x 40 plasma cv
+  - SIMOA x40 plasma coefficient of variation
+  - x40 plasma CV
+  - x40 plasma assay CV
   level: visit
   type: numeric
 - name: simoa_x_40_plasma_date
@@ -943,6 +1772,9 @@
   - simoa x 40 plasma date
   - Simoa X 40 Plasma Date
   - SIMOA_X_40_PLASMA_DATE
+  - SIMOA x40 plasma analysis date
+  - x40 plasma date analyzed
+  - x40 plasma assay date
   level: visit
   type: date
 - name: simoa_x_40_plasma_mean
@@ -953,6 +1785,9 @@
   - simoa x 40 plasma mean
   - Simoa X 40 Plasma Mean
   - SIMOA_X_40_PLASMA_MEAN
+  - SIMOA x40 plasma mean
+  - x40 plasma concentration
+  - x40 plasma average
   level: visit
   type: numeric
 - name: simoa_x_40_plasma_plate
@@ -963,8 +1798,11 @@
   - simoa x 40 plasma plate
   - Simoa X 40 Plasma Plate
   - SIMOA_X_40_PLASMA_PLATE
+  - SIMOA x40 plasma assay plate
+  - x40 plasma plate number
+  - x40 plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: ugot_bd_tau_carboxylated_plasma_mean
   domain: bioch
   file: context/domains/bioch.md
@@ -973,6 +1811,9 @@
   - ugot_bd_tau_carboxylated_plasma_mean
   - UGOT BD Tau carboxylated plasma mean
   - ugot bd tau carboxylated plasma mean
+  - UGOT BD-Tau carboxylated plasma mean
+  - BD-Tau carboxylated plasma concentration
+  - BD-Tau carboxylated plasma average
   level: visit
   type: numeric
 - name: ugot_bd_tau_dyed_plasma_mean
@@ -983,6 +1824,9 @@
   - ugot_bd_tau_dyed_plasma_mean
   - UGOT BD Tau dyed plasma mean
   - ugot bd tau dyed plasma mean
+  - UGOT BD-Tau dyed plasma mean
+  - BD-Tau dyed plasma concentration
+  - BD-Tau dyed plasma average
   level: visit
   type: numeric
 - name: ugot_gfap_plasma_mean
@@ -993,6 +1837,10 @@
   - ugot_gfap_plasma_mean
   - UGOT GFAP plasma mean
   - ugot gfap plasma mean
+  - GFAP plasma concentration
+  - Growth Glial fibrillary acidic protein plasma concentration
+  - GFAP plasma average
+  - Growth Glial fibrillary acidic protein plasma average
   level: visit
   type: numeric
 - name: ugot_nfl_plasma_mean
@@ -1003,6 +1851,8 @@
   - ugot_nfl_plasma_mean
   - UGOT NfL plasma mean
   - ugot nfl plasma mean
+  - NfL plasma concentration
+  - NfL plasma average
   level: visit
   type: numeric
 - name: ugot_p181_carboxylated_plasma_mean
@@ -1013,16 +1863,24 @@
   - ugot_p181_carboxylated_plasma_mean
   - UGOT p181 carboxylated plasma mean
   - ugot p181 carboxylated plasma mean
+  - p181 carboxylated plasma concentration
+  - ptau 181 carboxylated plasma concentration
+  - p-tau 181 carboxylated plasma concentration
+  - p181 carboxylated plasma average
   level: visit
   type: numeric
 - name: ugot_p181_dyed_plasma_mean
   domain: bioch
   file: context/domains/bioch.md
   synonyms:
+  - Plasma ptau 181 dyed mean (UGOT)
+  - Plasma p-tau 181 dyed mean (UGOT)
   - UGOT_p181_dyed_plasma_mean
   - ugot_p181_dyed_plasma_mean
   - UGOT p181 dyed plasma mean
   - ugot p181 dyed plasma mean
+  - p181 dyed plasma concentration
+  - p181 dyed plasma average
   level: visit
   type: numeric
 - name: ugot_p217_plasma_mean
@@ -1033,6 +1891,8 @@
   - ugot_p217_plasma_mean
   - UGOT p217 plasma mean
   - ugot p217 plasma mean
+  - p217 plasma concentration
+  - p217 plasma average
   level: visit
   type: numeric
 - name: ugot_p231_carboxylated_plasma_mean
@@ -1043,6 +1903,9 @@
   - ugot_p231_carboxylated_plasma_mean
   - UGOT p231 carboxylated plasma mean
   - ugot p231 carboxylated plasma mean
+  - p231 carboxylated plasma concentration
+  - p231 carboxylated plasma average
+  - Plasma p-tau 231 carboxylated mean (UGOT)
   level: visit
   type: numeric
 - name: vegf_a_plasma_cv
@@ -1054,6 +1917,9 @@
   - VEGF A plasma CV
   - vegf a plasma cv
   - VEGF_A_plasma_cv
+  - VEGF-A plasma coefficient of variation
+  - vascular endothelial growth factor A plasma CV
+  - vascular endothelial growth factor A plasma assay CV
   level: visit
   type: numeric
 - name: vegf_a_plasma_date
@@ -1064,6 +1930,9 @@
   - vegf_a_plasma_date
   - VEGF A plasma date
   - vegf a plasma date
+  - VEGF-A plasma analysis date
+  - vascular endothelial growth factor A plasma date analyzed
+  - vascular endothelial growth factor A plasma assay date
   level: visit
   type: date
 - name: vegf_a_plasma_mean
@@ -1074,6 +1943,9 @@
   - vegf_a_plasma_mean
   - VEGF A plasma mean
   - vegf a plasma mean
+  - VEGF-A plasma mean
+  - vascular endothelial growth factor A plasma concentration
+  - vascular endothelial growth factor A plasma average
   level: visit
   type: numeric
 - name: vegf_a_plasma_plate
@@ -1084,8 +1956,11 @@
   - vegf_a_plasma_plate
   - VEGF A plasma plate
   - vegf a plasma plate
+  - VEGF-A plasma assay plate
+  - vascular endothelial growth factor A plasma plate number
+  - vascular endothelial growth factor A plasma plate
   level: visit
-  type: text
+  type: numeric
 - name: vegf_c_plasma_cv
   domain: bioch
   file: context/domains/bioch.md
@@ -1095,6 +1970,9 @@
   - VEGF C plasma CV
   - vegf c plasma cv
   - VEGF_C_plasma_cv
+  - VEGF-C plasma coefficient of variation
+  - vascular endothelial growth factor C plasma CV
+  - vascular endothelial growth factor C plasma assay CV
   level: visit
   type: numeric
 - name: vegf_c_plasma_date
@@ -1105,6 +1983,9 @@
   - vegf_c_plasma_date
   - VEGF C plasma date
   - vegf c plasma date
+  - VEGF-C plasma analysis date
+  - vascular endothelial growth factor C plasma date analyzed
+  - vascular endothelial growth factor C plasma assay date
   level: visit
   type: date
 - name: vegf_c_plasma_mean
@@ -1115,6 +1996,9 @@
   - vegf_c_plasma_mean
   - VEGF C plasma mean
   - vegf c plasma mean
+  - VEGF-C plasma mean
+  - vascular endothelial growth factor C plasma concentration
+  - vascular endothelial growth factor C plasma average
   level: visit
   type: numeric
 - name: vegf_c_plasma_plate
@@ -1125,8 +2009,1815 @@
   - vegf_c_plasma_plate
   - VEGF C plasma plate
   - vegf c plasma plate
+  - VEGF-C plasma assay plate
+  - vascular endothelial growth factor C plasma plate number
+  - vascular endothelial growth factor C plasma plate
+  level: visit
+  type: numeric
+- name: withdraw_cognitive_related
+  domain: cognition
+  file: context/domains/cognition.md
+  synonyms: []
+  level: subject
+  type: categorical
+- name: age
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Age
+  - age
+  - AGE
+  level: visit
+  type: numeric
+- name: cdr_commun
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Community Affairs
+  - cdr community affairs
+  - CDR_Commun
+  - cdr_commun
   level: visit
   type: text
+- name: cdr_home
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Home and Hobbies
+  - cdr home and hobbies
+  - CDR_Home
+  - cdr_home
+  level: visit
+  type: text
+- name: cdr_judg
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Judgement
+  - cdr judgement
+  - CDR_Judg
+  - cdr_judg
+  level: visit
+  type: text
+- name: cdr_mem
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Memory
+  - cdr memory
+  - CDR_Mem
+  - cdr_mem
+  level: visit
+  type: text
+- name: cdr_orien
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Orientation
+  - cdr orientation
+  - CDR_Orien
+  - cdr_orien
+  level: visit
+  type: text
+- name: cdr_pc
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Personal Care
+  - cdr personal care
+  - CDR_PC
+  - cdr_pc
+  level: visit
+  type: text
+- name: cdr_total
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDR Score
+  - cdr score
+  - CDR_Total
+  - cdr_total
+  level: visit
+  type: numeric
+- name: cerad_learning
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Learning
+  - cerad learning
+  - CERAD_Learning
+  - cerad_learning
+  level: visit
+  type: text
+- name: cerad_learning_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Learning Regression T-score
+  - cerad learning regression t-score
+  - CERAD_Learning_regr_t_score
+  - cerad_learning_regr_t_score
+  level: visit
+  type: categorical
+- name: cerad_recall
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall total
+  - cerad recall total
+  - CERAD_Recall
+  - cerad_recall
+  level: visit
+  type: text
+- name: cerad_recall_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall Regression T-score
+  - cerad recall regression t-score
+  - CERAD_recall_regr_t_score
+  - cerad_recall_regr_t_score
+  level: visit
+  type: numeric
+- name: cerad_recog
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition total
+  - cerad recognition total
+  - CERAD_Recog
+  - cerad_recog
+  level: visit
+  type: text
+- name: cerad_recog_ddi_percentile
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition DDI percentile
+  - cerad recognition ddi percentile
+  - CERAD_recog_DDI_percentile
+  - cerad_recog_ddi_percentile
+  level: visit
+  type: categorical
+- name: cerad_trial1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 1 total
+  - cerad trial 1 total
+  - CERAD_Trial1
+  - cerad_trial1
+  level: visit
+  type: text
+- name: cerad_trial2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 total
+  - cerad trial 2 total
+  - CERAD_Trial2
+  - cerad_trial2
+  level: visit
+  type: text
+- name: cerad_trial3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 total
+  - cerad trial 3 total
+  - CERAD_Trial3
+  - cerad_trial3
+  level: visit
+  type: text
+- name: clock_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CDT score
+  - cdt score
+  - Clock_score
+  - clock_score
+  level: visit
+  type: numeric
+- name: cowat_1let
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - COWAT Letter 1 number of correct words
+  - cowat letter 1 number of correct words
+  - COWAT_1Let
+  - cowat_1let
+  level: visit
+  type: numeric
+- name: cowat_2let
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - COWAT Letter 2 number of correct words
+  - cowat letter 2 number of correct words
+  - COWAT_2Let
+  - cowat_2let
+  level: visit
+  type: numeric
+- name: cowat_3let
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - COWAT Letter 3 number of correct words
+  - cowat letter 3 number of correct words
+  - COWAT_3Let
+  - cowat_3let
+  level: visit
+  type: numeric
+- name: cowat_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - COWAT Regression T-score
+  - cowat regression t-score
+  - cowat_regr_t_score
+  level: visit
+  type: numeric
+- name: cowat_total
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - COWAT Total of correct words
+  - cowat total of correct words
+  - COWAT_Total
+  - cowat_total
+  level: visit
+  type: numeric
+- name: cs_status
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Normal Cognitive Screening
+  - normal cognitive screening
+  - cs_status
+  level: visit
+  type: categorical
+- name: date
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Date
+  - date
+  - DATE
+  level: visit
+  type: date
+- name: label
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Label
+  - label
+  - LABEL
+  level: visit
+  type: text
+- name: mmse_1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE year
+  - mmse year
+  - MMSE_1
+  - mmse_1
+  level: visit
+  type: numeric
+- name: mmse_10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE floor
+  - mmse floor
+  - MMSE_10
+  - mmse_10
+  level: visit
+  type: numeric
+- name: mmse_11_num
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE 3 words number of repetitions
+  - mmse 3 words number of repetitions
+  - MMSE_11_num
+  - mmse_11_num
+  level: visit
+  type: numeric
+- name: mmse_12
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Calculation
+  - mmse calculation
+  - MMSE_12
+  - mmse_12
+  level: visit
+  type: numeric
+- name: mmse_13
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Recall of 3 words
+  - mmse recall of 3 words
+  - MMSE_13
+  - mmse_13
+  level: visit
+  type: numeric
+- name: mmse_14
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Naming of pensil
+  - mmse naming of pensil
+  - MMSE_14
+  - mmse_14
+  level: visit
+  type: numeric
+- name: mmse_15
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Naming of wristwatch
+  - mmse naming of wristwatch
+  - MMSE_15
+  - mmse_15
+  level: visit
+  type: numeric
+- name: mmse_16_num
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE number of phrase repetitions
+  - mmse number of phrase repetitions
+  - MMSE_16_num
+  - mmse_16_num
+  level: visit
+  type: numeric
+- name: mmse_17
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Follow three-step command
+  - mmse follow three-step command
+  - MMSE_17
+  - mmse_17
+  level: visit
+  type: numeric
+- name: mmse_18
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Written command
+  - mmse written command
+  - MMSE_18
+  - mmse_18
+  level: visit
+  type: numeric
+- name: mmse_19
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Written sentence
+  - mmse written sentence
+  - MMSE_19
+  - mmse_19
+  level: visit
+  type: numeric
+- name: mmse_2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE season
+  - mmse season
+  - MMSE_2
+  - mmse_2
+  level: visit
+  type: numeric
+- name: mmse_20
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Figure copy
+  - mmse figure copy
+  - MMSE_20
+  - mmse_20
+  level: visit
+  type: numeric
+- name: mmse_3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE month
+  - mmse month
+  - MMSE_3
+  - mmse_3
+  level: visit
+  type: numeric
+- name: mmse_4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE date
+  - mmse date
+  - MMSE_4
+  - mmse_4
+  level: visit
+  type: numeric
+- name: mmse_5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE week
+  - mmse week
+  - MMSE_5
+  - mmse_5
+  level: visit
+  type: numeric
+- name: mmse_6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE country
+  - mmse country
+  - MMSE_6
+  - mmse_6
+  level: visit
+  type: numeric
+- name: mmse_7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE county
+  - mmse county
+  - MMSE_7
+  - mmse_7
+  level: visit
+  type: numeric
+- name: mmse_8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE municipality
+  - mmse municipality
+  - MMSE_8
+  - mmse_8
+  level: visit
+  type: numeric
+- name: mmse_9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE building
+  - mmse building
+  - MMSE_9
+  - mmse_9
+  level: visit
+  type: numeric
+- name: mmse_total
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE Total Score
+  - mmse total score
+  - MMSE_Total
+  - mmse_total
+  level: visit
+  type: text
+- name: mmse_version
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MMSE version
+  - mmse version
+  - MMSE_version
+  - mmse_version
+  level: visit
+  type: text
+- name: moca_total
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - MOCA total
+  - moca total
+  - moca_total
+  level: visit
+  type: numeric
+- name: recall_w1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 1
+  - cerad recall word 1
+  - Recall_w1
+  - recall_w1
+  level: visit
+  type: boolean
+- name: recall_w10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 10
+  - cerad recall word 10
+  - Recall_w10
+  - recall_w10
+  level: visit
+  type: boolean
+- name: recall_w2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 2
+  - cerad recall word 2
+  - Recall_w2
+  - recall_w2
+  level: visit
+  type: boolean
+- name: recall_w3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 3
+  - cerad recall word 3
+  - Recall_w3
+  - recall_w3
+  level: visit
+  type: boolean
+- name: recall_w4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 4
+  - cerad recall word 4
+  - Recall_w4
+  - recall_w4
+  level: visit
+  type: boolean
+- name: recall_w5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 5
+  - cerad recall word 5
+  - Recall_w5
+  - recall_w5
+  level: visit
+  type: boolean
+- name: recall_w6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 6
+  - cerad recall word 6
+  - Recall_w6
+  - recall_w6
+  level: visit
+  type: boolean
+- name: recall_w7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 7
+  - cerad recall word 7
+  - Recall_w7
+  - recall_w7
+  level: visit
+  type: boolean
+- name: recall_w8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 8
+  - cerad recall word 8
+  - Recall_w8
+  - recall_w8
+  level: visit
+  type: boolean
+- name: recall_w9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recall word 9
+  - cerad recall word 9
+  - Recall_w9
+  - recall_w9
+  level: visit
+  type: boolean
+- name: recog_w1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 1
+  - cerad recognition word 1
+  - Recog_w1
+  - recog_w1
+  level: visit
+  type: numeric
+- name: recog_w10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 10
+  - cerad recognition word 10
+  - Recog_w10
+  - recog_w10
+  level: visit
+  type: numeric
+- name: recog_w11
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 11
+  - cerad recognition word 11
+  - Recog_w11
+  - recog_w11
+  level: visit
+  type: numeric
+- name: recog_w12
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 12
+  - cerad recognition word 12
+  - Recog_w12
+  - recog_w12
+  level: visit
+  type: numeric
+- name: recog_w13
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 13
+  - cerad recognition word 13
+  - Recog_w13
+  - recog_w13
+  level: visit
+  type: numeric
+- name: recog_w14
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 14
+  - cerad recognition word 14
+  - Recog_w14
+  - recog_w14
+  level: visit
+  type: numeric
+- name: recog_w15
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 15
+  - cerad recognition word 15
+  - Recog_w15
+  - recog_w15
+  level: visit
+  type: numeric
+- name: recog_w16
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 16
+  - cerad recognition word 16
+  - Recog_w16
+  - recog_w16
+  level: visit
+  type: numeric
+- name: recog_w17
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 17
+  - cerad recognition word 17
+  - Recog_w17
+  - recog_w17
+  level: visit
+  type: numeric
+- name: recog_w18
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 18
+  - cerad recognition word 18
+  - Recog_w18
+  - recog_w18
+  level: visit
+  type: numeric
+- name: recog_w19
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 19
+  - cerad recognition word 19
+  - Recog_w19
+  - recog_w19
+  level: visit
+  type: numeric
+- name: recog_w2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 2
+  - cerad recognition word 2
+  - Recog_w2
+  - recog_w2
+  level: visit
+  type: numeric
+- name: recog_w20
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 20
+  - cerad recognition word 20
+  - Recog_w20
+  - recog_w20
+  level: visit
+  type: numeric
+- name: recog_w3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 3
+  - cerad recognition word 3
+  - Recog_w3
+  - recog_w3
+  level: visit
+  type: numeric
+- name: recog_w4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 4
+  - cerad recognition word 4
+  - Recog_w4
+  - recog_w4
+  level: visit
+  type: numeric
+- name: recog_w5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 5
+  - cerad recognition word 5
+  - Recog_w5
+  - recog_w5
+  level: visit
+  type: numeric
+- name: recog_w6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 6
+  - cerad recognition word 6
+  - Recog_w6
+  - recog_w6
+  level: visit
+  type: numeric
+- name: recog_w7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 7
+  - cerad recognition word 7
+  - Recog_w7
+  - recog_w7
+  level: visit
+  type: numeric
+- name: recog_w8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 8
+  - cerad recognition word 8
+  - Recog_w8
+  - recog_w8
+  level: visit
+  type: numeric
+- name: recog_w9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Recognition word 9
+  - cerad recognition word 9
+  - Recog_w9
+  - recog_w9
+  level: visit
+  type: numeric
+- name: sum_boxes
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Sum of points
+  - sum of points
+  - Sum_Boxes
+  - sum_boxes
+  level: visit
+  type: text
+- name: tmt_a_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMT-A regression T-Score
+  - tmt-a regression t-score
+  - tmt_a_regr_t_score
+  level: visit
+  type: numeric
+- name: tmt_b_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMT-B regression T-Score
+  - tmt-b regression t-score
+  - tmt_b_regr_t_score
+  level: visit
+  type: numeric
+- name: tmta_failed
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMTA Failed
+  - TMT-A Failed
+  - tmta failed
+  - tmt-a failed
+  - TMTA_Failed
+  - tmta_failed
+  level: visit
+  type: boolean
+- name: tmta_mistake
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMT-A Mistakes
+  - TMTA Mistakes
+  - tmta mistakes
+  - TMTA_Mistake
+  - tmta_mistake
+  level: visit
+  type: numeric
+- name: tmta_sec
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMT-A Seconds
+  - TMTA Seconds
+  - tmt-a seconds
+  - tmta seconds
+  - TMTA_Sec
+  - tmta_sec
+  level: visit
+  type: numeric
+- name: tmtb_failed
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMTB Failed
+  - tmtb failed
+  - TMTB_Failed
+  - tmtb_failed
+  level: visit
+  type: boolean
+- name: tmtb_mistake
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMTB Mistakes
+  - TMT-B Mistakes
+  - tmt-b mistakes
+  - tmtb mistakes
+  - TMTB_Mistake
+  - tmtb_mistake
+  level: visit
+  type: numeric
+- name: tmtb_sec
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - TMTB Seconds
+  - tmt-b seconds
+  - TMTB_Sec
+  - tmtb_sec
+  level: visit
+  type: numeric
+- name: trial1_w1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 1
+  - cerad trial 1 word 1
+  - Trial1_w1
+  - trial1_w1
+  level: visit
+  type: boolean
+- name: trial1_w10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 10
+  - cerad trial 1 word 10
+  - Trial1_w10
+  - trial1_w10
+  level: visit
+  type: boolean
+- name: trial1_w2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 2
+  - cerad trial 1 word 2
+  - Trial1_w2
+  - trial1_w2
+  level: visit
+  type: boolean
+- name: trial1_w3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 3
+  - cerad trial 1 word 3
+  - Trial1_w3
+  - trial1_w3
+  level: visit
+  type: boolean
+- name: trial1_w4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 4
+  - cerad trial 1 word 4
+  - Trial1_w4
+  - trial1_w4
+  level: visit
+  type: boolean
+- name: trial1_w5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 5
+  - cerad trial 1 word 5
+  - Trial1_w5
+  - trial1_w5
+  level: visit
+  type: boolean
+- name: trial1_w6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 6
+  - cerad trial 1 word 6
+  - Trial1_w6
+  - trial1_w6
+  level: visit
+  type: boolean
+- name: trial1_w7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 7
+  - cerad trial 1 word 7
+  - Trial1_w7
+  - trial1_w7
+  level: visit
+  type: boolean
+- name: trial1_w8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 8
+  - cerad trial 1 word 8
+  - Trial1_w8
+  - trial1_w8
+  level: visit
+  type: boolean
+- name: trial1_w9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - Cerad Trial 1 word 9
+  - cerad trial 1 word 9
+  - Trial1_w9
+  - trial1_w9
+  level: visit
+  type: boolean
+- name: trial2_w1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 1
+  - cerad trial 2 word 1
+  - Trial2_w1
+  - trial2_w1
+  level: visit
+  type: boolean
+- name: trial2_w10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 10
+  - cerad trial 2 word 10
+  - Trial2_w10
+  - trial2_w10
+  level: visit
+  type: boolean
+- name: trial2_w2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 2
+  - cerad trial 2 word 2
+  - Trial2_w2
+  - trial2_w2
+  level: visit
+  type: boolean
+- name: trial2_w3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 3
+  - cerad trial 2 word 3
+  - Trial2_w3
+  - trial2_w3
+  level: visit
+  type: boolean
+- name: trial2_w4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 4
+  - cerad trial 2 word 4
+  - Trial2_w4
+  - trial2_w4
+  level: visit
+  type: boolean
+- name: trial2_w5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 5
+  - cerad trial 2 word 5
+  - Trial2_w5
+  - trial2_w5
+  level: visit
+  type: boolean
+- name: trial2_w6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 6
+  - cerad trial 2 word 6
+  - Trial2_w6
+  - trial2_w6
+  level: visit
+  type: boolean
+- name: trial2_w7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 7
+  - cerad trial 2 word 7
+  - Trial2_w7
+  - trial2_w7
+  level: visit
+  type: boolean
+- name: trial2_w8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 8
+  - cerad trial 2 word 8
+  - Trial2_w8
+  - trial2_w8
+  level: visit
+  type: boolean
+- name: trial2_w9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 2 word 9
+  - cerad trial 2 word 9
+  - Trial2_w9
+  - trial2_w9
+  level: visit
+  type: boolean
+- name: trial3_w1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 1
+  - cerad trial 3 word 1
+  - Trial3_w1
+  - trial3_w1
+  level: visit
+  type: boolean
+- name: trial3_w10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 10
+  - cerad trial 3 word 10
+  - Trial3_w10
+  - trial3_w10
+  level: visit
+  type: boolean
+- name: trial3_w2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 2
+  - cerad trial 3 word 2
+  - Trial3_w2
+  - trial3_w2
+  level: visit
+  type: boolean
+- name: trial3_w3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 3
+  - cerad trial 3 word 3
+  - Trial3_w3
+  - trial3_w3
+  level: visit
+  type: boolean
+- name: trial3_w4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 4
+  - cerad trial 3 word 4
+  - Trial3_w4
+  - trial3_w4
+  level: visit
+  type: boolean
+- name: trial3_w5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 5
+  - cerad trial 3 word 5
+  - Trial3_w5
+  - trial3_w5
+  level: visit
+  type: boolean
+- name: trial3_w6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 6
+  - cerad trial 3 word 6
+  - Trial3_w6
+  - trial3_w6
+  level: visit
+  type: boolean
+- name: trial3_w7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 7
+  - cerad trial 3 word 7
+  - Trial3_w7
+  - trial3_w7
+  level: visit
+  type: boolean
+- name: trial3_w8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 8
+  - cerad trial 3 word 8
+  - Trial3_w8
+  - trial3_w8
+  level: visit
+  type: boolean
+- name: trial3_w9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - CERAD Trial 3 word 9
+  - cerad trial 3 word 9
+  - Trial3_w9
+  - trial3_w9
+  level: visit
+  type: boolean
+- name: vosp_1
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 1 correct
+  - vosp picture 1 correct
+  - VOSP_1
+  - vosp_1
+  level: visit
+  type: text
+- name: vosp_10
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 10 correct
+  - vosp picture 10 correct
+  - VOSP_10
+  - vosp_10
+  level: visit
+  type: text
+- name: vosp_10_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 10 answer
+  - vosp picture 10 answer
+  - VOSP_10_ans
+  - vosp_10_ans
+  level: visit
+  type: text
+- name: vosp_11
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 11 correct
+  - vosp picture 11 correct
+  - VOSP_11
+  - vosp_11
+  level: visit
+  type: text
+- name: vosp_11_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 11 answer
+  - vosp picture 11 answer
+  - VOSP_11_ans
+  - vosp_11_ans
+  level: visit
+  type: text
+- name: vosp_12
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 12 correct
+  - vosp picture 12 correct
+  - VOSP_12
+  - vosp_12
+  level: visit
+  type: text
+- name: vosp_12_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 12 answer
+  - vosp picture 12 answer
+  - VOSP_12_ans
+  - vosp_12_ans
+  level: visit
+  type: text
+- name: vosp_13
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 13 correct
+  - vosp picture 13 correct
+  - VOSP_13
+  - vosp_13
+  level: visit
+  type: text
+- name: vosp_13_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 13 answer
+  - vosp picture 13 answer
+  - VOSP_13_ans
+  - vosp_13_ans
+  level: visit
+  type: text
+- name: vosp_14
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 14 correct
+  - vosp picture 14 correct
+  - VOSP_14
+  - vosp_14
+  level: visit
+  type: text
+- name: vosp_14_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 14 answer
+  - vosp picture 14 answer
+  - VOSP_14_ans
+  - vosp_14_ans
+  level: visit
+  type: text
+- name: vosp_15
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 15 correct
+  - vosp picture 15 correct
+  - VOSP_15
+  - vosp_15
+  level: visit
+  type: text
+- name: vosp_15_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 15 answer
+  - vosp picture 15 answer
+  - VOSP_15_ans
+  - vosp_15_ans
+  level: visit
+  type: text
+- name: vosp_16
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 16 correct
+  - vosp picture 16 correct
+  - VOSP_16
+  - vosp_16
+  level: visit
+  type: text
+- name: vosp_16_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 16 answer
+  - vosp picture 16 answer
+  - VOSP_16_ans
+  - vosp_16_ans
+  level: visit
+  type: text
+- name: vosp_17
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 17 correct
+  - vosp picture 17 correct
+  - VOSP_17
+  - vosp_17
+  level: visit
+  type: text
+- name: vosp_17_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 17 answer
+  - vosp picture 17 answer
+  - VOSP_17_ans
+  - vosp_17_ans
+  level: visit
+  type: text
+- name: vosp_18
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 18 correct
+  - vosp picture 18 correct
+  - VOSP_18
+  - vosp_18
+  level: visit
+  type: text
+- name: vosp_18_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 18 answer
+  - vosp picture 18 answer
+  - VOSP_18_ans
+  - vosp_18_ans
+  level: visit
+  type: text
+- name: vosp_19
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 19 correct
+  - vosp picture 19 correct
+  - VOSP_19
+  - vosp_19
+  level: visit
+  type: text
+- name: vosp_19_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 19 answer
+  - vosp picture 19 answer
+  - VOSP_19_ans
+  - vosp_19_ans
+  level: visit
+  type: text
+- name: vosp_1_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 1 answer
+  - vosp picture 1 answer
+  - VOSP_1_ans
+  - vosp_1_ans
+  level: visit
+  type: text
+- name: vosp_2
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 2 correct
+  - vosp picture 2 correct
+  - VOSP_2
+  - vosp_2
+  level: visit
+  type: text
+- name: vosp_20
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 20 correct
+  - vosp picture 20 correct
+  - VOSP_20
+  - vosp_20
+  level: visit
+  type: text
+- name: vosp_20_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 20 answer
+  - vosp picture 20 answer
+  - VOSP_20_ans
+  - vosp_20_ans
+  level: visit
+  type: text
+- name: vosp_21
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 21 correct
+  - vosp picture 21 correct
+  - VOSP_21
+  - vosp_21
+  level: visit
+  type: text
+- name: vosp_21_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 21 answer
+  - vosp picture 21 answer
+  - VOSP_21_ans
+  - vosp_21_ans
+  level: visit
+  type: text
+- name: vosp_22
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 22 correct
+  - vosp picture 22 correct
+  - VOSP_22
+  - vosp_22
+  level: visit
+  type: text
+- name: vosp_22_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 22 answer
+  - vosp picture 22 answer
+  - VOSP_22_ans
+  - vosp_22_ans
+  level: visit
+  type: text
+- name: vosp_23
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 23 correct
+  - vosp picture 23 correct
+  - VOSP_23
+  - vosp_23
+  level: visit
+  type: text
+- name: vosp_23_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 23 answer
+  - vosp picture 23 answer
+  - VOSP_23_ans
+  - vosp_23_ans
+  level: visit
+  type: text
+- name: vosp_24
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 24 correct
+  - vosp picture 24 correct
+  - VOSP_24
+  - vosp_24
+  level: visit
+  type: text
+- name: vosp_24_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 24 answer
+  - vosp picture 24 answer
+  - VOSP_24_ans
+  - vosp_24_ans
+  level: visit
+  type: text
+- name: vosp_25
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 25 correct
+  - vosp picture 25 correct
+  - VOSP_25
+  - vosp_25
+  level: visit
+  type: text
+- name: vosp_25_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 25 answer
+  - vosp picture 25 answer
+  - VOSP_25_ans
+  - vosp_25_ans
+  level: visit
+  type: text
+- name: vosp_26
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 26 correct
+  - vosp picture 26 correct
+  - VOSP_26
+  - vosp_26
+  level: visit
+  type: text
+- name: vosp_26_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 26 answer
+  - vosp picture 26 answer
+  - VOSP_26_ans
+  - vosp_26_ans
+  level: visit
+  type: text
+- name: vosp_27
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 27 correct
+  - vosp picture 27 correct
+  - VOSP_27
+  - vosp_27
+  level: visit
+  type: text
+- name: vosp_27_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 27 answer
+  - vosp picture 27 answer
+  - VOSP_27_ans
+  - vosp_27_ans
+  level: visit
+  type: text
+- name: vosp_28
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 28 correct
+  - vosp picture 28 correct
+  - VOSP_28
+  - vosp_28
+  level: visit
+  type: text
+- name: vosp_28_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 28 answer
+  - vosp picture 28 answer
+  - VOSP_28_ans
+  - vosp_28_ans
+  level: visit
+  type: text
+- name: vosp_29
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 29 correct
+  - vosp picture 29 correct
+  - VOSP_29
+  - vosp_29
+  level: visit
+  type: text
+- name: vosp_29_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 29 answer
+  - vosp picture 29 answer
+  - VOSP_29_ans
+  - vosp_29_ans
+  level: visit
+  type: text
+- name: vosp_2_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 2 answer
+  - vosp picture 2 answer
+  - VOSP_2_ans
+  - vosp_2_ans
+  level: visit
+  type: text
+- name: vosp_3
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 3 correct
+  - vosp picture 3 correct
+  - VOSP_3
+  - vosp_3
+  level: visit
+  type: text
+- name: vosp_30
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 30 correct
+  - vosp picture 30 correct
+  - VOSP_30
+  - vosp_30
+  level: visit
+  type: text
+- name: vosp_30_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 30 answer
+  - vosp picture 30 answer
+  - VOSP_30_ans
+  - vosp_30_ans
+  level: visit
+  type: text
+- name: vosp_3_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 3 answer
+  - vosp picture 3 answer
+  - VOSP_3_ans
+  - vosp_3_ans
+  level: visit
+  type: text
+- name: vosp_4
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 4 correct
+  - vosp picture 4 correct
+  - VOSP_4
+  - vosp_4
+  level: visit
+  type: text
+- name: vosp_4_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 4 answer
+  - vosp picture 4 answer
+  - VOSP_4_ans
+  - vosp_4_ans
+  level: visit
+  type: text
+- name: vosp_5
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 5 correct
+  - vosp picture 5 correct
+  - VOSP_5
+  - vosp_5
+  level: visit
+  type: text
+- name: vosp_5_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 5 answer
+  - vosp picture 5 answer
+  - VOSP_5_ans
+  - vosp_5_ans
+  level: visit
+  type: text
+- name: vosp_6
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 6 correct
+  - vosp picture 6 correct
+  - VOSP_6
+  - vosp_6
+  level: visit
+  type: text
+- name: vosp_6_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 6 answer
+  - vosp picture 6 answer
+  - VOSP_6_ans
+  - vosp_6_ans
+  level: visit
+  type: text
+- name: vosp_7
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 7 correct
+  - vosp picture 7 correct
+  - VOSP_7
+  - vosp_7
+  level: visit
+  type: text
+- name: vosp_7_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 7 answer
+  - vosp picture 7 answer
+  - VOSP_7_ans
+  - vosp_7_ans
+  level: visit
+  type: text
+- name: vosp_8
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 8 correct
+  - vosp picture 8 correct
+  - VOSP_8
+  - vosp_8
+  level: visit
+  type: text
+- name: vosp_8_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 8 answer
+  - vosp picture 8 answer
+  - VOSP_8_ans
+  - vosp_8_ans
+  level: visit
+  type: text
+- name: vosp_9
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 9 correct
+  - vosp picture 9 correct
+  - VOSP_9
+  - vosp_9
+  level: visit
+  type: text
+- name: vosp_9_ans
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Picture 9 answer
+  - vosp picture 9 answer
+  - VOSP_9_ans
+  - vosp_9_ans
+  level: visit
+  type: text
+- name: vosp_regr_t_score
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP regression T-Score
+  - vosp regression t-score
+  - vosp_regr_t_score
+  level: visit
+  type: numeric
+- name: vosp_total
+  domain: cs
+  file: context/domains/cs.md
+  synonyms:
+  - VOSP Total Score
+  - vosp total score
+  - VOSP_Total
+  - vosp_total
+  level: visit
+  type: numeric
 - name: a
   domain: csf
   file: context/domains/csf.md
@@ -1165,7 +3856,7 @@
   synonyms:
   - A_ratio
   - a_ratio
-  - A ratio
+  - Amyloid status based on Abeta ratio
   - a ratio
   level: visit
   type: categorical
@@ -1177,7 +3868,7 @@
   - abeta cutoff
   - abeta_cutoff
   level: visit
-  type: date
+  type: numeric
 - name: age
   domain: csf
   file: context/domains/csf.md
@@ -1211,6 +3902,9 @@
   file: context/domains/csf.md
   synonyms:
   - alpha-2-macroglobulin mean
+  - alpha2M mean
+  - "\u03B12M"
+  - A2M
   - alpha2M_mean
   - alpha2m_mean
   level: visit
@@ -1225,7 +3919,7 @@
   - Alpha2M Plate
   - ALPHA2M_PLATE
   level: visit
-  type: text
+  type: numeric
 - name: atn
   domain: csf
   file: context/domains/csf.md
@@ -1280,7 +3974,7 @@
   - axl plate
   - axl_plate
   level: visit
-  type: text
+  type: numeric
 - name: bace_cv
   domain: csf
   file: context/domains/csf.md
@@ -1306,6 +4000,9 @@
   file: context/domains/csf.md
   synonyms:
   - BACE mean
+  - Beta-site APP cleaving enzyme 1 mean
+  - Beta-secretase 1 mean
+  - BACE1
   - bace mean
   - BACE_mean
   - bace_mean
@@ -1320,7 +4017,7 @@
   - BACE_plate
   - bace_plate
   level: visit
-  type: text
+  type: numeric
 - name: clusterin_cv
   domain: csf
   file: context/domains/csf.md
@@ -1359,18 +4056,20 @@
   - Clusterin_plate
   - clusterin_plate
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta38
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Abeta38
+  - "ELISA A\u03B238"
+  - ELISA CSF AB38
   - csf_abeta38
   - CSF Abeta38
   - csf abeta38
   - CSF_ABETA38
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta38norm
   domain: csf
   file: context/domains/csf.md
@@ -1381,18 +4080,20 @@
   - csf abeta38norm
   - CSF_ABETA38NORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta40
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Abeta40
+  - "ELISA A\u03B240"
+  - ELISA CSF AB40
   - csf_abeta40
   - CSF Abeta40
   - csf abeta40
   - CSF_ABETA40
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta40norm
   domain: csf
   file: context/domains/csf.md
@@ -1403,18 +4104,20 @@
   - csf abeta40norm
   - CSF_ABETA40NORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta42
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Abeta42
-  - csf_abeta42
   - CSF Abeta42
+  - "ELISA A\u03B242"
+  - ELISA CSF AB42
+  - csf_abeta42
   - csf abeta42
   - CSF_ABETA42
   level: visit
-  type: text
+  type: numeric
 - name: csf_abeta42norm
   domain: csf
   file: context/domains/csf.md
@@ -1425,40 +4128,42 @@
   - csf abeta42norm
   - CSF_ABETA42NORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_albumin
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Albumin
-  - csf_albumin
   - CSF Albumin
+  - csf_albumin
   - csf albumin
   - CSF_ALBUMIN
   level: visit
-  type: text
+  type: numeric
 - name: csf_albuminnorm
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_AlbuminNorm
+  - CSF Albumin Normal
   - csf_albuminnorm
   - CSF AlbuminNorm
   - csf albuminnorm
   - CSF_ALBUMINNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_alphasyn
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Alphasyn
+  - CSF Alphasynuclein
   - csf_alphasyn
   - CSF Alphasyn
   - csf alphasyn
   - CSF_ALPHASYN
   level: visit
-  type: text
+  type: numeric
 - name: csf_alphasynnorm
   domain: csf
   file: context/domains/csf.md
@@ -1469,29 +4174,31 @@
   - csf alphasynnorm
   - CSF_ALPHASYNNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_glu
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Glu
+  - CSF Glucose
   - csf_glu
   - CSF Glu
   - csf glu
   - CSF_GLU
   level: visit
-  type: text
+  type: numeric
 - name: csf_glunorm
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_GluNorm
+  - CSF Glucose Normal
   - csf_glunorm
   - CSF GluNorm
   - csf glunorm
   - CSF_GLUNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_leukoc
   domain: csf
   file: context/domains/csf.md
@@ -1502,7 +4209,7 @@
   - csf leukoc
   - CSF_LEUKOC
   level: visit
-  type: text
+  type: numeric
 - name: csf_leukocnorm
   domain: csf
   file: context/domains/csf.md
@@ -1513,17 +4220,20 @@
   - csf leukocnorm
   - CSF_LEUKOCNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_nfl
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_NFL
+  - ELISA NFL
+  - ELISA CSF NFL
+  - ELISA Neurofilament Light
   - csf_nfl
   - CSF NFL
   - csf nfl
   level: visit
-  type: float
+  type: numeric
 - name: csf_nflnorm
   domain: csf
   file: context/domains/csf.md
@@ -1534,19 +4244,20 @@
   - csf nflnorm
   - CSF_NFLNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_ptau
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_Ptau
+  - CSF Phospho Tau
   - csf_ptau
   - CSF Ptau
   - csf ptau
   - CSF_PTAU
   - pTau
   level: visit
-  type: text
+  type: numeric
 - name: csf_ptaunorm
   domain: csf
   file: context/domains/csf.md
@@ -1557,18 +4268,19 @@
   - csf ptaunorm
   - CSF_PTAUNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_totprot
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_TotProt
+  - CSF Total Protein
   - csf_totprot
   - CSF TotProt
   - csf totprot
   - CSF_TOTPROT
   level: visit
-  type: text
+  type: numeric
 - name: csf_totprotnorm
   domain: csf
   file: context/domains/csf.md
@@ -1579,18 +4291,19 @@
   - csf totprotnorm
   - CSF_TOTPROTNORM
   level: visit
-  type: text
+  type: numeric
 - name: csf_tottau
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - CSF_TotTau
+  - CSF Total Tau
   - csf_tottau
   - CSF TotTau
   - csf tottau
   - CSF_TOTTAU
   level: visit
-  type: text
+  type: numeric
 - name: csf_tottaunorm
   domain: csf
   file: context/domains/csf.md
@@ -1601,7 +4314,7 @@
   - csf tottaunorm
   - CSF_TOTTAUNORM
   level: visit
-  type: text
+  type: numeric
 - name: date
   domain: csf
   file: context/domains/csf.md
@@ -1625,7 +4338,7 @@
   domain: csf
   file: context/domains/csf.md
   synonyms:
-  - Fractalkin date
+  - Fractalkine date
   - fractalkin date
   - Fractalkin_date
   - fractalkin_date
@@ -1645,12 +4358,11 @@
   domain: csf
   file: context/domains/csf.md
   synonyms:
-  - Fractalkin plate
-  - fractalkin plate
+  - Fractalkine plate
   - Fractalkin_plate
   - fractalkin_plate
   level: visit
-  type: text
+  type: numeric
 - name: freeze_thaw_cycles
   domain: csf
   file: context/domains/csf.md
@@ -1660,7 +4372,7 @@
   - Freeze Thaw Cycles
   - FREEZE_THAW_CYCLES
   level: visit
-  type: text
+  type: numeric
 - name: ifn_gamma_cv
   domain: csf
   file: context/domains/csf.md
@@ -1708,7 +4420,7 @@
   - IFN_gamma_plate
   - ifn_gamma_plate
   level: visit
-  type: text
+  type: numeric
 - name: ifnb_cv
   domain: csf
   file: context/domains/csf.md
@@ -1734,6 +4446,8 @@
   file: context/domains/csf.md
   synonyms:
   - IFNb mean
+  - Interferon beta mean
+  - "IFN-\u03B2"
   - ifnb mean
   - IFNb_mean
   - ifnb_mean
@@ -1748,7 +4462,7 @@
   - IFNb_plate
   - ifnb_plate
   level: visit
-  type: text
+  type: numeric
 - name: il10_cv
   domain: csf
   file: context/domains/csf.md
@@ -1774,6 +4488,8 @@
   file: context/domains/csf.md
   synonyms:
   - IL10 mean
+  - Interleukin-10 mean
+  - IL-10
   - il10 mean
   - IL10_mean
   - il10_mean
@@ -1788,7 +4504,7 @@
   - IL10_plate
   - il10_plate
   level: visit
-  type: text
+  type: numeric
 - name: il12p70_cv
   domain: csf
   file: context/domains/csf.md
@@ -1814,6 +4530,8 @@
   file: context/domains/csf.md
   synonyms:
   - IL12p70 mean
+  - Interleukin-12 p70 mean
+  - IL-12p70
   - il12p70 mean
   - IL12p70_mean
   - il12p70_mean
@@ -1828,7 +4546,7 @@
   - IL12p70_plate
   - il12p70_plate
   level: visit
-  type: text
+  type: numeric
 - name: il13_cv
   domain: csf
   file: context/domains/csf.md
@@ -1855,6 +4573,8 @@
   synonyms:
   - IL13 mean
   - il13 mean
+  - Interleukin-13 mean
+  - IL-13
   - IL13_mean
   - il13_mean
   level: visit
@@ -1868,7 +4588,7 @@
   - IL13_plate
   - il13_plate
   level: visit
-  type: text
+  type: numeric
 - name: il18_cv
   domain: csf
   file: context/domains/csf.md
@@ -1895,6 +4615,8 @@
   synonyms:
   - IL18 mean
   - il18 mean
+  - Interleukin-18 mean
+  - IL-18
   - IL18_mean
   - il18_mean
   level: visit
@@ -1908,7 +4630,7 @@
   - IL18_plate
   - il18_plate
   level: visit
-  type: text
+  type: numeric
 - name: il1b_cv
   domain: csf
   file: context/domains/csf.md
@@ -1934,6 +4656,8 @@
   file: context/domains/csf.md
   synonyms:
   - IL1b mean
+  - Interleukin-1 beta
+  - "IL-1\u03B2"
   - il1b mean
   - IL1b_mean
   - il1b_mean
@@ -1948,7 +4672,7 @@
   - IL1b_plate
   - il1b_plate
   level: visit
-  type: text
+  type: numeric
 - name: il6_cv
   domain: csf
   file: context/domains/csf.md
@@ -1974,6 +4698,8 @@
   file: context/domains/csf.md
   synonyms:
   - IL6 mean
+  - Interleukin-6 mean
+  - IL-6
   - il6 mean
   - IL6_mean
   - il6_mean
@@ -1988,7 +4714,7 @@
   - IL6_plate
   - il6_plate
   level: visit
-  type: text
+  type: numeric
 - name: label
   domain: csf
   file: context/domains/csf.md
@@ -2003,6 +4729,7 @@
   file: context/domains/csf.md
   synonyms:
   - MCP1 CV
+  - Monocyte chemoattractant protein-1 CV
   - mcp1 cv
   - MCP1_cv
   - mcp1_cv
@@ -2013,7 +4740,7 @@
   file: context/domains/csf.md
   synonyms:
   - MCP1 date
-  - mcp1 date
+  - Monocyte chemoattractant protein-1 date
   - MCP1_date
   - mcp1_date
   level: visit
@@ -2023,6 +4750,7 @@
   file: context/domains/csf.md
   synonyms:
   - MCP1 mean
+  - Monocyte chemoattractant protein-1 mean
   - mcp1 mean
   - MCP1_mean
   - mcp1_mean
@@ -2033,11 +4761,12 @@
   file: context/domains/csf.md
   synonyms:
   - MCP1 plate
+  - Monocyte chemoattractant protein-1 plate
   - mcp1 plate
   - MCP1_plate
   - mcp1_plate
   level: visit
-  type: text
+  type: numeric
 - name: mmp9_cv
   domain: csf
   file: context/domains/csf.md
@@ -2063,6 +4792,7 @@
   file: context/domains/csf.md
   synonyms:
   - MMP9 mean
+  - Matrix metallopeptidase 9 mean
   - mmp9 mean
   - MMP9_mean
   - mmp9_mean
@@ -2077,7 +4807,7 @@
   - MMP9_plate
   - mmp9_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_20_x_cv
   domain: csf
   file: context/domains/csf.md
@@ -2125,7 +4855,7 @@
   - MSD_20_X_plate
   - msd_20_x_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_ab_38_cv
   domain: csf
   file: context/domains/csf.md
@@ -2173,7 +4903,7 @@
   - MSD_AB_38_plate
   - msd_ab_38_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_ab_40_cv
   domain: csf
   file: context/domains/csf.md
@@ -2221,7 +4951,7 @@
   - MSD_AB_40_plate
   - msd_ab_40_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_ab_42_cv
   domain: csf
   file: context/domains/csf.md
@@ -2269,7 +4999,7 @@
   - MSD_AB_42_plate
   - msd_ab_42_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_gfap_cv
   domain: csf
   file: context/domains/csf.md
@@ -2299,6 +5029,8 @@
   file: context/domains/csf.md
   synonyms:
   - MSD_GFAP_mean
+  - Glial fibrillary acidic protein
+  - Mesoscale GFAP mean
   - msd_gfap_mean
   - MSD GFAP mean
   - msd gfap mean
@@ -2315,7 +5047,7 @@
   - MSD_GFAP_plate
   - msd_gfap_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_mmp2_cv
   domain: csf
   file: context/domains/csf.md
@@ -2345,6 +5077,7 @@
   file: context/domains/csf.md
   synonyms:
   - MSD_MMP2_mean
+  - Matrix metalloproteinase-2 mean
   - msd_mmp2_mean
   - MSD MMP2 mean
   - msd mmp2 mean
@@ -2361,7 +5094,7 @@
   - MSD_MMP2_plate
   - msd_mmp2_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_nfl_cv
   domain: csf
   file: context/domains/csf.md
@@ -2391,6 +5124,8 @@
   file: context/domains/csf.md
   synonyms:
   - MSD_NfL mean
+  - Mesoscale NfL mean
+  - Neurofilament light chain mean
   - msd_nfl mean
   - MSD NfL mean
   - msd nfl mean
@@ -2409,7 +5144,7 @@
   - MSD_NfL_plate
   - msd_nfl_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_pdgfrbeta_cv
   domain: csf
   file: context/domains/csf.md
@@ -2439,6 +5174,9 @@
   file: context/domains/csf.md
   synonyms:
   - MSD_PDGFRBETA_mean
+  - Mesoscale PDGFRBETA mean
+  - PDGFR-beta
+  - Platelet-derived growth factor receptor beta mean
   - msd_pdgfrbeta_mean
   - MSD PDGFRBETA mean
   - msd pdgfrbeta mean
@@ -2455,7 +5193,7 @@
   - MSD_PDGFRBETA_plate
   - msd_pdgfrbeta_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_x_34_cv
   domain: csf
   file: context/domains/csf.md
@@ -2503,7 +5241,7 @@
   - MSD_X_34_plate
   - msd_x_34_plate
   level: visit
-  type: text
+  type: numeric
 - name: msd_x_40_cv
   domain: csf
   file: context/domains/csf.md
@@ -2551,7 +5289,7 @@
   - MSD_X_40_plate
   - msd_x_40_plate
   level: visit
-  type: text
+  type: numeric
 - name: n
   domain: csf
   file: context/domains/csf.md
@@ -2585,6 +5323,8 @@
   file: context/domains/csf.md
   synonyms:
   - NG mean
+  - Neurogranin mean
+  - NGRN
   - ng mean
   - NG_mean
   - ng_mean
@@ -2599,7 +5339,7 @@
   - NG_plate
   - ng_plate
   level: visit
-  type: text
+  type: numeric
 - name: plgf_date
   domain: csf
   file: context/domains/csf.md
@@ -2615,6 +5355,7 @@
   file: context/domains/csf.md
   synonyms:
   - PlGF mean
+  - Placental growth factor mean
   - plgf mean
   - PlGF_mean
   - plgf_mean
@@ -2629,14 +5370,14 @@
   - PlGF_plate
   - plgf_plate
   level: visit
-  type: text
+  type: numeric
 - name: ratio_42_40
   domain: csf
   file: context/domains/csf.md
   synonyms:
-  - Ratio 42/40
-  - ratio 42/40
-  - ratio_42_40
+  - Abeta 42/40 Ratio
+  - abeta 42/40 ratio
+  - abeta_42_40_ratio
   level: visit
   type: numeric
 - name: t
@@ -2672,6 +5413,8 @@
   file: context/domains/csf.md
   synonyms:
   - TIMP1 mean
+  - Tissue inhibitor of metalloproteinases 1 mean
+  - TIMP-1
   - timp1 mean
   - TIMP1_mean
   - timp1_mean
@@ -2686,7 +5429,7 @@
   - TIMP1_plate
   - timp1_plate
   level: visit
-  type: text
+  type: numeric
 - name: timp2_date
   domain: csf
   file: context/domains/csf.md
@@ -2702,6 +5445,7 @@
   file: context/domains/csf.md
   synonyms:
   - TIMP-2 mean
+  - Tissue inhibitor of metalloproteinases-2 mean
   - timp-2 mean
   - TIMP2_mean
   - timp2_mean
@@ -2717,12 +5461,13 @@
   - Timp2 Plate
   - TIMP2_PLATE
   level: visit
-  type: text
+  type: numeric
 - name: tnfa_cv
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - TNFa CV
+  - Tumor necrosis factor alpha CV
   - tnfa cv
   - TNFa_cv
   - tnfa_cv
@@ -2743,6 +5488,8 @@
   file: context/domains/csf.md
   synonyms:
   - TNFa mean
+  - Tumor necrosis factor alpha mean
+  - "TNF-\u03B1"
   - tnfa mean
   - TNFa_mean
   - tnfa_mean
@@ -2757,7 +5504,7 @@
   - TNFa_plate
   - tnfa_plate
   level: visit
-  type: text
+  type: numeric
 - name: trem2_cv
   domain: csf
   file: context/domains/csf.md
@@ -2783,6 +5530,8 @@
   file: context/domains/csf.md
   synonyms:
   - TREM2 mean
+  - Triggering receptor expressed on myeloid cells 2 mean
+  - sTREM2
   - trem2 mean
   - TREM2_mean
   - trem2_mean
@@ -2797,7 +5546,7 @@
   - TREM2_plate
   - trem2_plate
   level: visit
-  type: text
+  type: numeric
 - name: tube_type
   domain: csf
   file: context/domains/csf.md
@@ -2822,6 +5571,7 @@
   file: context/domains/csf.md
   synonyms:
   - Tyro3 mean
+  - Tyrosine-protein kinase receptor mean
   - tyro3 mean
   - tyro3_mean
   level: visit
@@ -2834,14 +5584,14 @@
   - tyro3 plate
   - tyro3_plate
   level: visit
-  type: text
+  type: numeric
 - name: ugot_bd_tau_carboxylated_csf_mean
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - UGOT_BD_Tau_carboxylated_csf_mean
   - ugot_bd_tau_carboxylated_csf_mean
-  - UGOT BD Tau carboxylated csf mean
+  - UGOT BD-Tau carboxylated csf mean
   - ugot bd tau carboxylated csf mean
   level: visit
   type: numeric
@@ -2942,6 +5692,8 @@
   file: context/domains/csf.md
   synonyms:
   - VEGF_A mean
+  - Vascular endothelial growth factor A mean
+  - VEGF-A
   - vegf_a mean
   - VEGF A mean
   - vegf a mean
@@ -2960,7 +5712,7 @@
   - VEGF_A_plate
   - vegf_a_plate
   level: visit
-  type: text
+  type: numeric
 - name: vegf_c_date
   domain: csf
   file: context/domains/csf.md
@@ -2978,6 +5730,8 @@
   file: context/domains/csf.md
   synonyms:
   - VEGF_C mean
+  - Vascular endothelial growth factor C mean
+  - VEGF-C
   - vegf_c mean
   - VEGF C mean
   - vegf c mean
@@ -2996,12 +5750,13 @@
   - VEGF_C_plate
   - vegf_c_plate
   level: visit
-  type: text
+  type: numeric
 - name: ykl40_cv
   domain: csf
   file: context/domains/csf.md
   synonyms:
   - YKL40 CV
+  - YKL-40 CV
   - ykl40 cv
   - YKL40_cv
   - ykl40_cv
@@ -3012,6 +5767,7 @@
   file: context/domains/csf.md
   synonyms:
   - YKL40 date
+  - YKL-40 date
   - ykl40 date
   - YKL40_date
   - ykl40_date
@@ -3022,6 +5778,7 @@
   file: context/domains/csf.md
   synonyms:
   - YKL40 mean
+  - YKL-40 mean
   - ykl40 mean
   - YKL40_mean
   - ykl40_mean
@@ -3032,11 +5789,12 @@
   file: context/domains/csf.md
   synonyms:
   - YKL40 plate
+  - YKL-40 plate
   - ykl40 plate
   - YKL40_plate
   - ykl40_plate
   level: visit
-  type: text
+  type: numeric
 - name: age
   domain: dat
   file: context/domains/dat.md
@@ -3083,7 +5841,7 @@
   - EDU_LEVEL
   - edu_level
   level: visit
-  type: text
+  type: numeric
 - name: edu_years
   domain: dem
   file: context/domains/dem.md
@@ -3112,7 +5870,7 @@
   - LANGUAGE_OTHER
   - language_other
   level: visit
-  type: numeric
+  type: text
 - name: nation
   domain: dem
   file: context/domains/dem.md
@@ -3121,7 +5879,7 @@
   - nation
   - NATION
   level: visit
-  type: text
+  type: numeric
 - name: nation_other
   domain: dem
   file: context/domains/dem.md
@@ -3141,7 +5899,7 @@
   - RECRUIT
   - recruit
   level: visit
-  type: text
+  type: numeric
 - name: recruit_other
   domain: dem
   file: context/domains/dem.md
@@ -3171,7 +5929,7 @@
   - SUBJ_GROUP
   - subj_group
   level: visit
-  type: text
+  type: numeric
 - name: subj_group_text
   domain: dem
   file: context/domains/dem.md
@@ -3191,24 +5949,6 @@
   - AGE
   level: visit
   type: numeric
-- name: age
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Age
-  - age
-  - AGE
-  level: visit
-  type: numeric
-- name: date
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Date
-  - date
-  - DATE
-  level: visit
-  type: date
 - name: date
   domain: diag
   file: context/domains/diag.md
@@ -3226,26 +5966,6 @@
   - diagnosis
   - DIAG
   - diag
-  level: visit
-  type: text
-- name: diag
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Diagnosis
-  - diagnosis
-  - DIAG
-  - diag
-  level: visit
-  type: text
-- name: diag_age
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Age at diagnosis
-  - age at diagnosis
-  - DIAG_AGE
-  - diag_age
   level: visit
   type: numeric
 - name: diag_age
@@ -3268,26 +5988,6 @@
   - diag_date
   level: visit
   type: date
-- name: diag_date
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Date of diagnosis
-  - date of diagnosis
-  - DIAG_DATE
-  - diag_date
-  level: visit
-  type: date
-- name: diag_other_def
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Diagnosis other definition
-  - diagnosis other definition
-  - DIAG_OTHER_DEF
-  - diag_other_def
-  level: visit
-  type: text
 - name: diag_other_def
   domain: diag
   file: context/domains/diag.md
@@ -3306,26 +6006,6 @@
   - diagnosis of parkinson's disease
   - DIAG_PARK
   - diag_park
-  level: visit
-  type: text
-- name: diag_park
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Diagnosis of Parkinson's disease
-  - diagnosis of parkinson's disease
-  - DIAG_PARK
-  - diag_park
-  level: visit
-  type: text
-- name: diag_park_years
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Parkinson's diagnosis year
-  - parkinson's diagnosis year
-  - DIAG_PARK_YEARS
-  - diag_park_years
   level: visit
   type: numeric
 - name: diag_park_years
@@ -3347,63 +6027,29 @@
   - LABEL
   level: visit
   type: text
-- name: label
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Label
-  - label
-  - LABEL
-  level: visit
-  type: text
 - name: scd_symptoms
   domain: diag
   file: context/domains/diag.md
   synonyms:
+  - Subjective cognitive decline
   - SCD symptoms
   - scd symptoms
   - scd_symptoms
   level: visit
-  type: text
-- name: scd_symptoms
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - SCD symptoms
-  - scd symptoms
-  - scd_symptoms
-  level: visit
-  type: text
+  type: numeric
 - name: stag
   domain: diag
   file: context/domains/diag.md
   synonyms:
+  - Cognitive Stage
+  - cognitive stage
+  - Cognitive staging
   - Staging
   - staging
   - STAG
   - stag
   level: visit
-  type: text
-- name: stag
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Staging
-  - staging
-  - STAG
-  - stag
-  level: visit
-  type: text
-- name: stag_other_def
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Other definition for staging
-  - other definition for staging
-  - STAG_OTHER_DEF
-  - stag_other_def
-  level: visit
-  type: text
+  type: numeric
 - name: stag_other_def
   domain: diag
   file: context/domains/diag.md
@@ -3424,46 +6070,16 @@
   - stag_text
   level: visit
   type: categorical
-- name: stag_text
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Staging text
-  - staging text
-  - STAG_TEXT
-  - stag_text
-  level: visit
-  type: categorical
 - name: stag_with_criteria
   domain: diag
   file: context/domains/diag.md
   synonyms:
-  - Staging
-  - staging
+  - Legacy Staging
+  - legacy staging
   - STAG_WITH_CRITERIA
   - stag_with_criteria
   level: visit
-  type: text
-- name: stag_with_criteria
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Staging
-  - staging
-  - STAG_WITH_CRITERIA
-  - stag_with_criteria
-  level: visit
-  type: text
-- name: stag_with_criteria_text
-  domain: diag
-  file: context/domains/diag.md
-  synonyms:
-  - Staging text
-  - staging text
-  - STAG_WITH_CRITERIA_TEXT
-  - stag_with_criteria_text
-  level: visit
-  type: categorical
+  type: numeric
 - name: stag_with_criteria_text
   domain: diag
   file: context/domains/diag.md
@@ -11912,6 +14528,7 @@
   file: context/domains/mh.md
   synonyms:
   - Date
+  - MH date
   - date
   - DATE
   level: visit
@@ -12013,8 +14630,8 @@
   domain: mh
   file: context/domains/mh.md
   synonyms:
-  - Driving car
-  - driving car
+  - Participant currently drives
+  - participant currently drives
   - driving
   level: visit
   type: text
@@ -14785,6 +17402,8 @@
   file: context/domains/mh.md
   synonyms:
   - Leader
+  - Test leader
+  - Assessment leader
   - leader
   - t_leader
   level: visit
@@ -14893,8 +17512,9 @@
   domain: mrrep
   file: context/domains/mrrep.md
   synonyms:
-  - Status
-  - status
+  - Koedam PA Score
+  - koedam pa score
+  - Koedam_PA_Score
   - koedam_pa_score
   level: visit
   type: numeric
@@ -14982,7 +17602,7 @@
   domain: mrrep
   file: context/domains/mrrep.md
   synonyms:
-  - Status
+  - MRI Status
   - status
   - MRI_STATUS
   - mri_status
@@ -18000,3 +20620,55 @@
   - WEIGHTLOSS
   level: visit
   type: text
+- name: consent
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms:
+  - signed_consent
+  level: subject
+  type: boolean
+- name: finish_date
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms:
+  - end_of_participation_date
+  level: subject
+  type: date
+- name: inclusion
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms:
+  - Included
+  - Fullfilled Inclusion Criteria
+  - Met Inclusion Criteria
+  level: subject
+  type: boolean
+- name: status
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms:
+  - subject_status
+  - Subject Status
+  - enrollment_status
+  - Enrollment Status
+  level: subject
+  type: categorical
+- name: subject_enrollment_date
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms: []
+  level: subject
+  type: date
+- name: subject_status_comments
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms:
+  - status_comment
+  level: subject
+  type: text
+- name: withdrawal_reason
+  domain: subject_status
+  file: context/domains/subject_status.md
+  synonyms: []
+  level: subject
+  type: categorical

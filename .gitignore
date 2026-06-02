@@ -2,3 +2,7 @@
 .venv
 # ignore python cache files
 src/context_builder/__pycache__/
+src/context_builder/generators/__pycache__/
+
+# ignore macOS system files
+.DS_Store

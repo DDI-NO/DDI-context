@@ -4,65 +4,65 @@
 
 ### edu_level
 
-- type: text
+- type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Highest education level completed.
 - synonyms: ['Education Level', 'education level', 'EDU_LEVEL', 'edu_level']
 
 ### edu_years
 
 - type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Number of years of formal education completed.
 - synonyms: ['Education Years', 'education years', 'EDU_YEARS', 'edu_years']
 
 ### language
 
 - type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Primary language recorded for the participant. Integer coded.
 - synonyms: ['Language', 'language', 'LANGUAGE']
 
 ### language_other
 
-- type: numeric
+- type: text
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Free-text specification of language when "Other" is selected.
 - synonyms: ['Language Other', 'language other', 'LANGUAGE_OTHER', 'language_other']
 
 ### nation
 
-- type: text
+- type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Nation recorded for the participant. Integer coded.
 - synonyms: ['Nation', 'nation', 'NATION']
 
 ### nation_other
 
 - type: text
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Free-text specification of nation when "Other" is selected.
 - synonyms: ['Nation Other', 'nation other', 'NATION_OTHER', 'nation_other']
 
 ### recruit
 
-- type: text
+- type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Recruitment source or pathway recorded for the participant. Integer coded.
 - synonyms: ['Recruitment', 'recruitment', 'RECRUIT', 'recruit']
 
 ### recruit_other
 
 - type: text
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Free-text specification of recruitment when "Other" is selected.
 - synonyms: ['Recruit Other', 'recruit other', 'RECRUIT_OTHER', 'recruit_other']
 
 ### recruit_text
 
 - type: categorical
 - level: visit
-- definition: Label representation derived from coded values.
+- definition: Label representation of recruitment source derived from coded values.
 - values:
   - Advertisement
   - Referral to memory clinic
@@ -81,16 +81,16 @@ END
 
 ### subj_group
 
-- type: text
+- type: numeric
 - level: visit
-- definition: TODO: Define semantic meaning.
+- definition: Group classification assigned to the participant.
 - synonyms: ['Subject group', 'subject group', 'SUBJ_GROUP', 'subj_group']
 
 ### subj_group_text
 
 - type: categorical
 - level: visit
-- definition: Label representation derived from coded values.
+- definition: Label representation of group classification assigned to the participant, derived from coded values.
 - values:
   - Cognitive symptom group
   - Parkinsonism symptom group
