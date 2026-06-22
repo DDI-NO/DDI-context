@@ -102,3 +102,24 @@ Rule:
 - Validate value ranges for biomarkers
 - Inspect batch effects (`*_plate`)
 - Confirm visit ordering before longitudinal operations
+
+--- 
+
+## ATN biomarkers
+
+### Amyloid status (A)
+
+Amyloid status can be determined by different means: 
+- By default the `a` variable is used. It is based on the Aβ42/Aβ40 ratio. Cutoff point of 0.0774. It is the main variable for amyloid status classification in the CSF domain.
+
+Amyloid status/positivity determines AD pathology and is defined as follows:
+- `a=1` → amyloid positive (A+)
+- `a=0` → amyloid negative (A-)
+
+### Tau status (T)
+
+Tau status is determined by the `t` variable, which is based on `csf_ptau`.
+
+### Neurodegeneration status (N)
+
+Neurodegeneration status is determined by the `n` variable, which is based on `csf_tottau`.
