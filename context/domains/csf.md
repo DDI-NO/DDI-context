@@ -839,7 +839,7 @@
 - type: numeric
 - level: visit
 - definition: Coefficient of variation for Mesoscale GFAP concentration in CSF.
-- synonyms: ['MSD_NfL CV', 'msd_nfl cv', 'MSD NfL CV', 'msd nfl cv', 'MSD_GFAP_cv', 'msd_gfap_cv']
+- synonyms: ['MSD_GFAP CV', 'msd_gfap cv', 'MSD GFAP CV', 'msd gfap cv', 'MSD_GFAP_cv', 'msd_gfap_cv']
 
 ### msd_gfap_date
 
@@ -867,7 +867,7 @@
 - type: numeric
 - level: visit
 - definition: Coefficient of variation for Mesoscale MMP2 concentration in CSF.
-- synonyms: ['MSD_NfL CV', 'msd_nfl cv', 'MSD NfL CV', 'msd nfl cv', 'MSD_MMP2_cv', 'msd_mmp2_cv']
+- synonyms: ['MSD_MMP2 CV', 'msd_mmp2 cv', 'MSD MMP2 CV', 'msd mmp2 cv', 'MSD_MMP2_cv', 'msd_mmp2_cv']
 
 ### msd_mmp2_date
 
@@ -923,7 +923,7 @@
 - type: numeric
 - level: visit
 - definition: Coefficient of variation for Mesoscale PDGFRBETA concentration in CSF.
-- synonyms: ['MSD_NfL CV', 'msd_nfl cv', 'MSD NfL CV', 'msd nfl cv', 'MSD_PDGFRBETA_cv', 'msd_pdgfrbeta_cv']
+- synonyms: ['MSD_PDGFRBETA CV', 'msd_pdgfrbeta cv', 'MSD PDGFRBETA CV', 'msd pdgfrbeta cv', 'MSD_PDGFRBETA_cv', 'msd_pdgfrbeta_cv']
 
 ### msd_pdgfrbeta_date
 
